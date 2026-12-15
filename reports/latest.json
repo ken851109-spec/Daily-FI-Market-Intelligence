@@ -2,10 +2,16 @@
   "anchor": "ny_close",
   "archive_dates": [
     {
+      "date": "2026-12-15",
+      "label": "2026-12-15",
+      "href": "?date=2026-12-15",
+      "active": true
+    },
+    {
       "date": "2026-12-14",
       "label": "2026-12-14",
       "href": "?date=2026-12-14",
-      "active": true
+      "active": false
     },
     {
       "date": "2026-12-11",
@@ -867,332 +873,371 @@
       "return_basis": "total_return",
       "rows": [
         {
-          "change_1d": "+0.2023%",
-          "change_1m": "+1.5845%",
-          "change_1w": "+0.7654%",
+          "change_1d": "+0.0673%",
+          "change_1m": "+1.6526%",
+          "change_1w": "+0.8137%",
           "id": "lqd_ny_close",
-          "last": "104",
+          "last": "104.07",
           "ticker": "LQD"
         },
         {
-          "change_1d": "-0.0263%",
-          "change_1m": "-0.5784%",
-          "change_1w": "-0.0788%",
+          "change_1d": "-0.0394%",
+          "change_1m": "-0.6174%",
+          "change_1w": "-0.1837%",
           "id": "hyg_ny_close",
-          "last": "76.1",
+          "last": "76.07",
           "ticker": "HYG"
         },
         {
-          "change_1d": "-0.0549%",
-          "change_1m": "-0.7658%",
-          "change_1w": "-0.2629%",
+          "change_1d": "-0.022%",
+          "change_1m": "-0.7875%",
+          "change_1w": "-0.3066%",
           "id": "jnk_ny_close",
-          "last": "91.06",
+          "last": "91.04",
           "ticker": "JNK"
         },
         {
-          "change_1d": "+0.0111%",
-          "change_1m": "-0.6463%",
-          "change_1w": "+0.1668%",
+          "change_1d": "-0.0777%",
+          "change_1m": "-0.7231%",
+          "change_1w": "-0.1109%",
           "id": "emb_ny_close",
-          "last": "90.1",
+          "last": "90.03",
           "ticker": "EMB"
         }
       ],
-      "summary": "U.S. IG, U.S. HY and hard-currency EM spreads all widened modestly.",
+      "summary": "U.S. high-yield and hard-currency emerging-market spreads widened modestly.",
       "title": "Credit",
-      "value": "LQD 104 (+0.2023%) / HYG 76.1 (-0.0263%) / JNK 91.06 (-0.0549%) / EMB 90.1 (+0.0111%)"
+      "value": "LQD 104.07 (+0.0673%) / HYG 76.07 (-0.0394%) / JNK 91.04 (-0.022%) / EMB 90.03 (-0.0777%)"
     },
     {
       "id": "cross-asset-dollar-commodities",
       "reference_type": "ny_close",
       "rows": [
         {
-          "change_1d": "+0.381%",
-          "change_1m": "+2.4195%",
-          "change_1w": "+1.2156%",
+          "change_1d": "-0.118%",
+          "change_1m": "+2.3063%",
+          "change_1w": "+1.0073%",
           "id": "dxy_ny_close",
-          "last": "105.912",
+          "last": "105.795",
           "ticker": "DXY"
         },
         {
-          "change_1d": "+0.1425%",
-          "change_1m": "-11.4332%",
-          "change_1w": "-5.2457%",
+          "change_1d": "-1.806%",
+          "change_1m": "-12.7964%",
+          "change_1w": "-7.4979%",
           "id": "wti_ny_close",
-          "last": "77.31",
+          "last": "76.12",
           "ticker": "WTI"
         },
         {
-          "change_1d": "-0.2949%",
-          "change_1m": "-9.1476%",
-          "change_1w": "-5.974%",
+          "change_1d": "-1.7693%",
+          "change_1m": "-10.4805%",
+          "change_1w": "-8.2314%",
           "id": "brent_ny_close",
-          "last": "84.52",
+          "last": "83.28",
           "ticker": "Brent"
         },
         {
-          "change_1d": "-1.5279%",
-          "change_1m": "-5.9158%",
-          "change_1w": "-2.5972%",
+          "change_1d": "+0.9567%",
+          "change_1m": "-4.9358%",
+          "change_1w": "-1.9015%",
           "id": "gold_ny_close",
-          "last": "3686.5",
+          "last": "3724.8999",
           "ticker": "Gold"
         }
       ],
-      "summary": "The U.S. dollar strengthened, while WTI gave back most of its early gain.",
+      "summary": "The dollar slipped, and crude fell as reports pointed to continued oil flows through the Strait of Hormuz.",
       "title": "Dollar and commodities",
-      "value": "DXY 105.912 (+0.381%) / WTI 77.31 (+0.1425%) / Brent 84.52 (-0.2949%) / Gold 3686.5 (-1.5279%)"
+      "value": "DXY 105.795 (-0.118%) / WTI 76.12 (-1.806%) / Brent 83.28 (-1.7693%) / Gold 3724.8999 (+0.9567%)"
     },
     {
       "id": "cross-asset-equities-volatility",
       "reference_type": "ny_close",
       "rows": [
         {
-          "change_1d": "-1.1547%",
-          "change_1m": "-7.6318%",
-          "change_1w": "-3.2947%",
+          "change_1d": "-1.3046%",
+          "change_1m": "-8.8368%",
+          "change_1w": "-5.0106%",
           "id": "spx_ny_close",
-          "last": "6984.5801",
+          "last": "6893.46",
           "ticker": "SPX"
         },
         {
-          "change_1d": "-1.3728%",
-          "change_1m": "-7.129%",
-          "change_1w": "-1.8997%",
+          "change_1d": "-0.8599%",
+          "change_1m": "-7.9276%",
+          "change_1w": "-3.6075%",
           "id": "ndx_ny_close",
-          "last": "25951.6309",
+          "last": "25728.4785",
           "ticker": "NDX"
         },
         {
-          "change_1d": "-3.0733%",
-          "change_1m": "-12.4206%",
-          "change_1w": "-1.1762%",
+          "change_1d": "-0.5165%",
+          "change_1m": "-12.873%",
+          "change_1w": "-1.0481%",
           "id": "sox_ny_close",
-          "last": "8886.083",
+          "last": "8840.1865",
           "ticker": "SOX"
         },
         {
-          "change_1d": "+5.8495%",
-          "change_1m": "+27.513%",
-          "change_1w": "+5.804%",
+          "change_1d": "+3.2101%",
+          "change_1m": "+31.6062%",
+          "change_1w": "+16.3536%",
           "id": "vix_ny_close",
-          "last": "24.61",
+          "last": "25.4",
           "ticker": "VIX"
         }
       ],
-      "summary": "The VIX rose as U.S. stocks reversed early gains and selling spread from chipmakers to banks.",
+      "summary": "The VIX rose as all 11 S&P 500 sectors fell, even as Oracle rallied.",
       "title": "Equities and volatility",
-      "value": "S&P 500 6984.5801 (-1.1547%) / Nasdaq 100 25951.6309 (-1.3728%) / SOX 8886.083 (-3.0733%) / VIX 24.61 (+5.8495%)"
+      "value": "S&P 500 6893.46 (-1.3046%) / Nasdaq 100 25728.4785 (-0.8599%) / SOX 8840.1865 (-0.5165%) / VIX 25.4 (+3.2101%)"
     }
   ],
   "header": {
-    "as_of_note": "NY close · 2026-12-14",
+    "as_of_note": "NY close · 2026-12-15",
     "latest_update_cutoff": "NY close",
-    "stance": "Treasury yields fell as stocks reversed; credit spreads widened modestly.",
+    "stance": "Short Treasuries gained, the 30-year yield edged higher and high-yield spreads widened modestly.",
     "title": "Daily FI Market Intelligence"
   },
   "localizations": {
     "zh-TW": {
       "cross_asset_summaries": {
-        "credit": "美國投資等級債、非投資等級債及新興市場硬通貨債的信用利差均小幅擴大。",
-        "dollar_commodities": "美元走強，西德州中級原油回吐早盤大部分漲幅。",
-        "equities_volatility": "美股由漲轉跌，賣壓從晶片股蔓延至銀行股，VIX隨之上升。"
+        "credit": "美國高收益債與新興市場硬通貨債利差小幅擴大。",
+        "dollar_commodities": "美元走弱；有消息指出原油仍持續通過荷姆茲海峽，油價下跌。",
+        "equities_volatility": "甲骨文逆勢上漲，但標普500指數11個類股全數下跌，VIX走高。"
       },
       "header": {
-        "stance": "美股由漲轉跌，美債殖利率下滑，信用利差小幅擴大。"
+        "stance": "短天期美債上漲，30年期殖利率微升，高收益債利差小幅擴大。"
       },
-      "long_thesis_markdown": "## 美股回吐早盤漲幅，美債走高\n\n美股早盤上漲，標普500指數一度漲近1%，西德州中級原油（WTI）最多漲1.7%。據Bloomberg報導，紐約時間接近中午時，美股漲勢已逆轉，標普500回吐漲幅，油價也吐回大半漲幅，美債殖利率則觸及盤中低點。10年期美債殖利率終場下跌5.0個基點至4.84%；標普500收跌1.15%，WTI仍小漲0.14%，收在每桶77.31美元。\n\n甲骨文公布財報前，投資人原本聚焦科技股，那斯達克100指數下跌1.37%，費城半導體指數跌3.07%。賣壓也蔓延至銀行股，KBW銀行指數上週已跌入熊市，摩根大通與美國銀行週一分別下跌2.9%與2.4%。投資人正在衡量聯準會還會升息多少，銀行股延續跌勢，加深了市場對經濟成長的疑慮。BNY Investments的Brendan Murphy表示，隨著美股走弱，美債重新發揮對沖股票跌勢的作用。\n\n長天期美債盤中一度領漲，但收盤時以5年期在各指標天期中表現最佳，殖利率下跌5.5個基點至4.69%。2年期下跌4.9個基點至4.71%；30年期下跌4.6個基點至5.23%，創8月下旬以來最低收盤水準。2年與10年期利差當日僅收斂0.1個基點至13.3個基點，2年與30年期利差則微幅擴大0.2個基點至51.7個基點。把時間拉長，曲線趨平更為明顯：過去一個月，2年與10年期利差收斂16.1個基點，同期10年期殖利率下跌29.2個基點。\n\n週一10年期美債殖利率的兩個組成項目同步下滑：實質殖利率下跌2.9個基點至2.75%，反映投資人所要求通膨補償的損益兩平通膨率則下降2.0個基點至2.09%。上週五，實質殖利率上升，但通膨補償降幅更大。Bloomberg報導，10年期美債選擇權出現大額交易，押注殖利率在年底前或到1月下旬降至4.70%。美國銀行、高盛及摩根大通等至少七家大型銀行則在每週研究報告中指出，聯準會的緊縮前景將使長短天期殖利率差距縮小。\n\n聖路易聯準銀行總裁Alberto Musalem認為，現行利率仍具刺激性，聯準會的緊縮工作將持續到明年春季。若經濟維持強勁、勞動市場保持平衡，他認為還需要再升息幾次。他指出，除了供給衝擊，AI基礎設施擴建帶來的需求也是通膨來源；若經濟降溫、通膨更快回落，政策就會調整。聯準會上週升息25個基點後，多數官員預估明年至少還會升息兩次。\n\n加拿大統計局公布，11月消費者物價年增率從10月的3.1%降至2.4%，主因是汽油價格回落。汽油價格單月下跌13.6%，年增率從30.9%降至11.1%。扣除汽油後，物價年增率僅從2.2%降至2.0%。製造業銷售量仍有成長，10月銷售額月增2.0%，創823億加元新高，按固定價格計算也成長1.1%。\n\n涉及聯準會獨立性的理事免職案也有新進展。美國國家經濟委員會主任Kevin Hassett告訴聯準會理事Lisa Cook，他接獲通知，司法部目前沒有對她進行刑事調查。Hassett表示，司法部負責民事事務的律師預計將協助白宮小組評估，是否建議總統Donald Trump依據法定事由免除Cook的職務。Cook否認房貸相關指控，並拒絕出席週一的程序；她的律師質疑程序是否公平。最高法院先前基於正當程序阻止Trump免除Cook的職務，但未裁定被指控的行為是否構成免職事由。\n\n## 短期國庫券標售殖利率上升，監管機構擬加強掌握債市槓桿\n\n附息美債殖利率走低之際，短期國庫券標售的得標殖利率反而上升。3個月期國庫券以4.280%標出，高於前次的4.255%及Finviz所列的市場共識4.2143%。6個月期得標殖利率則由4.390%升至4.435%。美國財政部這次標售950億美元的13週期國庫券及820億美元的26週期國庫券，投標倍數分別為2.72倍及2.76倍。兩期認購倍數相近，得標結構卻有差異。間接投標人取得6個月期競標得標額的56.8%，高於3個月期的52.3%。初級交易商在6個月期的得標占比為30.9%，低於3個月期的38.4%。\n\n兩場標售適逢紐約聯準銀行按計畫重啟國庫券購買，以管理準備金。巴克萊的Samuel Earl認為，聯準會很有可能把1月中旬至2月中旬這一期的購買規模從首月的100億美元提高到200億美元。購債旨在維持貨幣市場正常運作，政策利率則另行決定。Bloomberg的Odd Lots指出，聯準會貼現窗口借款自United Fidelity Bank於11月倒閉後已經回落，但仍高於今年稍早的水準。\n\n金融穩定委員會（FSB）提出六項核心指標，用於追蹤主要主權債市場的非銀行機構風險，涵蓋曝險、潛在損失及槓桿。FSB也徵詢市場意見，了解如何衡量擁擠部位及附買回交易的擔保品折扣，也就是貸方對擔保品價值打的折扣。徵詢期至2月19日。監管機構通常能掌握有境內交易對手參與的附買回交易，但兩家境外機構之間的交易可能不在其掌握範圍內。基金若以某一司法管轄區發行的債券作擔保，卻在另一司法管轄區借款，這項資訊缺口就格外重要。\n\n美債基差交易部位在1月一度達到約1.3兆美元，之後回落。FSB指出，槓桿策略在市場正常運作時有助於流動性及價格發現，但若投資人迅速退出，也可能放大賣壓。2020年3月，投資人急於籌現，紛紛解除美債基差交易部位；近期避險基金撤出部位，也加劇了法國公債的價格調整。FSB未指定申報頻率。\n\n## 甲骨文信用利差收斂，AI新債融資成本仍高\n\n美國投資等級債、非投資等級債及新興市場硬通貨債的信用利差週一均小幅擴大。美債走高支撐投資等級債基金LQD，當日報酬率為0.20%；非投資等級債基金HYG的報酬率為負0.03%。美股收盤後，甲骨文公布財報，這家債券交易活躍的發行人為信用市場帶來較正面的訊號。\n\n甲骨文營收成長38%至221億美元，雲端基礎設施營收增逾一倍至100億美元，超過分析師預期的90.6億美元。甲骨文大舉借款興建資料中心，債權人尤其關注公司能否交付運算容量。這次優於預期的雲端基礎設施營收，顯示公司向OpenAI等客戶交付容量已有進展。\n\n據ICE Data Services，甲骨文5年期債務違約保護成本最多下降20個基點至375.8個基點，為12月3日以來最低。據Trace成交資料，甲骨文2066年到期、票息6.85%的債券利差收斂約24個基點至393個基點，仍遠高於Bloomberg高評級債券指數截至上週五收盤的平均利差97個基點。甲骨文是該指數中規模最大的企業發行人，流通在外債務約1,245億美元，這檔債券是其交易最活躍的券種之一。Nvidia與Meta的違約保護成本也下降，CoreWeave與SpaceX則上升。\n\n新建資料中心的發債成本仍高。TeraWulf擬發行52.5億美元非投資等級債，為肯塔基州Hawesville一座由Anthropic承租20年的資料中心籌措建設資金。知情人士表示，初步定價討論指向約11%的殖利率，認購金額已足以涵蓋擬發行規模，由摩根士丹利領銜的承銷團預計週三完成發行。Anthropic同意負擔約8.6%利率以上的利息差額，讓TeraWulf可以向債券投資人提供較高殖利率，而無須自行吸收全部增額。TeraWulf週一向監管機關提交的文件顯示，扣除Anthropic負擔的部分後，公司採用的假設利率為8.56%。\n\n除了利息補貼，這項租賃另有信用支持。Google上月同意為Anthropic約190億美元的租賃承諾提供後盾；若Anthropic取得約定的投資等級評等並維持至少三個月，這項支持即告終止。TeraWulf在2025年發行的32億美元債券同樣有Google提供信用支持，當時發行殖利率為7.75%，目前交易價格高於面額。Applied Digital上週為一項與Meta相關的計畫籌資，成本約9.6%，較幾個月前為不同地點、不同客戶的計畫籌資時高出逾2.6個百分點。\n\n保險業也在尋找分散資料中心建置風險的途徑。SCOR Investment Partners的Sidney Rostan表示，自2026年初以來，約有六家經紀商與投資人就資料中心巨災債券展開初步洽談，首筆交易可能在明年年中前後出現，但他所在的公司尚未收到詳細提案。據Howden估計，一座設備齊全的資料中心成本可高達400億美元，曝險集中於少數設施，有別於一般巨災債券通常涵蓋大量不動產。Rostan指出，若以風速等實際可測量的指標作為債券的觸發條件，就能降低估算單一設施損失的難度；一旦達到約定門檻，投資人的本金仍可能受損。\n\n## 資產出售挹注資金，Vista Land與Telesat爭取時間\n\nBP同意以最高36億美元將英國北海業務出售給Serica Energy，延續執行長Meg O’Neill精簡業務、改善資產負債表的做法。BP已把淨負債降至139億美元，今年也暫停庫藏股買回。若採用涵蓋混合型證券、租賃及深水地平線事故相關負債的較廣口徑，9月底的負債為443億美元，公司預計年底將降至330億至350億美元。投資人將在週二的策略說明會關注，BP的負債與現金流須達到什麼條件，公司才能恢復股東回饋，尤其是在油價持續低於今年支撐財務改善的水準時。\n\nEngie同意將法國天然氣儲存業務30%的股權出售給法國信託投資局（Caisse des Dépôts et Consignations）。在公司將支出重心轉向電力基礎設施之際，這筆交易將使淨金融負債減少13億歐元。至於比利時向Engie及Electrabel收購核能業務的協議，已在比利時政府垮台後暫緩締結；各方簽署的意向書仍有效至2027年6月30日。\n\n在菲律賓，PhilRatings將Vista Land & Lifescapes旗下60億披索債券的評等從PRS Aaa、展望穩定，下調至PRS Ca−、展望負向。按該機構的評等尺度，這批債券已接近違約。Vista Land另有一筆31.7億披索的債券款項，正設法在寬限期內付清，期限於週二屆滿。這家開發商表示，正著手以股東提供的資金付款；PhilRatings則表示，仍未收到股東墊款的確切到位時程或進度更新。\n\n加拿大工業部長Mélanie Joly表示，為掌握本國通訊的主導權，渥太華將繼續支持衛星營運商Telesat，但尚未決定是否再提供資金。聯邦政府2024年提供的21.4億加元貸款，撥給開發低地球軌道衛星系統Lightspeed的子公司，該系統預計2028年開始營運。眼前較急迫的債務問題在既有衛星業務：債權人同意暫緩行使債權至1月18日；標普認定短期展延到期日等同違約，將Telesat Geo的評等降至D。\n\n## 預算左右公債定價，比利時公債走勢背離德債\n\n德國、英國公債跟隨美債走高。據Bloomberg，德國10年期公債殖利率下跌3個基點至3.09%，英國同天期殖利率下跌4個基點至4.99%。比利時公債走勢相反：各方未能就如何在2029年前填補100億歐元的預算缺口達成共識，總理Bart De Wever週六辭職，之後首個交易日，比利時10年期公債相對同天期德債的利差擴大5個基點至94個基點。卸任的五黨執政聯盟中，有四黨表態願意繼續合作。比利時央行預估，財政赤字占GDP比率將由2025年的5.2%升至2028年的5.7%。\n\n法國總理Sébastien Lecornu挺過不信任投票。Marine Le Pen所屬政黨放棄推翻政府，讓預算程序得以繼續。\n\n匈牙利國會通過2027年預算，目標是把赤字占GDP比率從今年逾7%降至4.9%。淨融資需求預計降得更快，將由GDP的9.2%降至3.9%；本月預計到位的100億歐元歐盟援助將充實現金緩衝。依照計畫，匈牙利將大幅減少福林債發行，並發行82億歐元的國際債券，主要以歐元及美元計價。債務管理機構也計畫開始調整舉債架構，為日後加入採用歐元前須參與的匯率機制做準備。\n\n在英國，尋求取得泰晤士水務控制權的債權人提出紓困方案，擬沖銷數十億英鎊債務、提供逾100億英鎊的新股權資金與融資，並讓政府持有一股黃金股。債權人表示，方案不須政府出資，但黃金股將賦予內閣部長監督權，也能要求新業主履行承諾。根據英國國家統計局的分類規則，這些權利可能被視為公部門控制。統計局對英格蘭各水務公司的審查預計在2027年第一季完成。英國預算責任辦公室估計，若將水務業納入公共部門資產負債表，公共部門淨金融負債可能增加780億英鎊，相當於GDP的2.8%。債權人表示，黃金股條款仍可能在與政府協商時調整。\n\n歐洲央行支持由Pablo Hernández de Cos接替將於2月初卸任的Christine Lagarde。現任國際清算銀行總經理Hernández de Cos釋出延續Lagarde政策路線的訊號，向歐洲議員表示，有需要時將採取行動，維護物價穩定及貨幣政策在歐元區的傳導。歐洲各國領袖預計週三給予最終批准。德國的Markus Brunnermeier與法國的Laurence Boone也將於明年加入由六人組成的歐洲央行執行委員會。\n\n從歐洲ETF的申購情況看，流向歐元債的資金只占一小部分。LSEG Lipper估計，11月歐洲ETF淨流入548億歐元，其中470億歐元流入股票型ETF。債券型ETF淨流入65億歐元，光是美元債類別就吸收35億歐元，占了一半以上，歐元債類別則為19億歐元。\n\n名目公債走高之際，市場對長期通膨的定價仍相對溫和。週一，歐元區5年後起算的5年期通膨交換利率約為2.06%，美國同類指標則約為2.30%。Amundi固定收益主管Amaury d’Orsay認為，即使短期物價壓力消退，這些水準仍可能低估人口老化、能源轉型與去全球化所帶來的通膨持續性。他認為更長天期的通膨保護較具價值，例舉10至15年期的美國抗通膨債券及歐洲通膨連結債。\n\n## 短觀調查強化日本升息預期，亞洲各地利率走向不一\n\n日本央行短觀調查顯示，大型製造業信心升至1991年以來最高。指數由9月的24升至12月的27，優於經濟學家預期；大型服務業信心也在物流業帶動下改善。企業財務狀況指數維持在11，但商業本票發行環境指數由4降至0。企業對5年後的通膨預期仍為2.5%。景氣轉強、融資環境整體仍寬鬆，強化了市場對日本央行將在週五升息至1.5%的預期，接下來更大的問題是後續升息步調。\n\n不過，各規模製造商對下季的看法都較保守。大型製造業預估景氣判斷指數將回落至23，中型企業預估由25降至18，小型企業則預估由18降至13。日本央行評估週五之後的升息步調時，訂單能否支撐目前的景氣水準值得留意。\n\n日圓仍走弱。據Bloomberg行情綜述，日圓貶值0.2%至1美元兌161.77日圓，進口成本因而仍受關注。日本國會已批准自4月起將食品與飲料稅率由8%降至1%，為期兩年。首相高市早苗承諾，將把公債發行量維持在市場可吸收的水準。財務大臣片山皋月估計，減稅每年耗費4.3兆日圓，其他稅收增加可望抵銷部分影響，使2027會計年度的稅收淨損失略高於2兆日圓。她表示，政府檢討支出後已找出至少1兆日圓的節省空間。完整財源規劃將納入4月起的新會計年度預算。\n\n澳洲國民銀行（NAB）將澳洲央行首次降息的預測由8月提前至5月，並將2027年預期降息幅度提高一倍至100個基點。澳洲央行上週將利率維持在4.85%。NAB首席經濟學家Sally Auld指出，房價下跌、失業率上升及信心走弱，顯示經濟可能需要更早獲得政策支持；若通膨更難降溫，或勞動市場更為穩定，首次降息也可能延後。\n\n印度11月通膨率從6.09%升至6.17%，連續第二個月超過印度央行6%的上限，但低於市場預測中位數6.30%，印度10年期公債殖利率下跌3個基點至7.20%。據Bloomberg Economics，食品通膨率升至9.04%，核心通膨率持平於4.5%。印度11月貿易逆差創新高，也可能使盧比及進口價格另行承壓。\n\n通膨數據公布前，印度1年與5年期利率交換曲線已倒掛，2年與10年期利差也接近倒掛。這樣的曲線形狀符合投資人的預期：印度央行本月升息50個基點、幅度大於預期，利率短期仍可能走高，較遠期才有望回落。Kotak Mahindra Bank的Upasna Bhardwaj認為，未來幾個月通膨率可能維持在6%左右，仍有再升息25至50個基點的空間。Bloomberg Economics的Abhishek Gupta則預期印度央行2月按兵不動，認為大宗商品價格下跌及盧比走強應有助於通膨降溫。\n\n印度對美採購承諾將如何影響貿易逆差，還要看實際交貨時程。美國貿易代表署表示，美印雙邊貿易談判已大致完成，印度承諾未來5年向美國採購合計5,000億美元的能源產品、飛機與零件、科技產品及煤炭。美越則在12月14日簽署聯合聲明，確認雙方談判已大致完成。兩國仍須各自辦理內部程序，才能簽署正式協議並使其生效。\n\n巴基斯坦今年累計升息150個基點後，將政策利率維持在12%。通膨率自3月起一直高於央行5%至7%的目標區間，但官員認為現行利率足以讓通膨在中期回到區間內，並預估截至6月的會計年度經濟成長約4%。巴基斯坦本月稍早首度在國際市場發行盧比計價債券，籌得4.71億美元；國際貨幣基金（IMF）也在12月11日批准撥款12億美元。\n\n中國人民銀行公布，11月底社會融資規模存量年增7.0%，其中政府債券餘額年增14.3%，達人民幣107.71兆元，占社融存量的比重較去年同期上升1.5個百分點至22.9%。同期，金融機構對實體經濟發放的人民幣貸款餘額年增4.5%，占比則下降1.4個百分點至59.4%。\n\n中國表示，明年將擴大政府支出，以抵銷財政因素對內需的拖累。Bloomberg報導，北京也計畫將汽車、機車等部分商品的稅收改在銷售環節徵收，並放寬部分境外融資限制。\n\n## 美元走強，考驗邊境市場本幣債\n\n美債走高之際，美元指數上漲0.38%至105.91。Bloomberg編製的另一項美元指標已連續七週上漲，市場對聯準會進一步緊縮的預期為美元提供支撐。MSCI新興市場貨幣指數變動不大，但多數新興市場貨幣兌美元走弱，其中南非蘭特與智利披索表現落後，也受到銅價下跌拖累。\n\n據Bloomberg，尚比亞與奈及利亞本幣債今年以來分別繳出28%與20%的報酬，高於涵蓋範圍較廣的新興市場本幣債指數的4%。兩個市場自11月以來隨銅價及油價回落而回吐部分漲幅，但Amundi與William Blair仍看好部分非洲本幣債有續漲空間。William Blair的Yvette Babb認為，埃及實質殖利率偏高，政策仍有放寬空間；奈及利亞的外部緩衝也在改善。即使債券本身走高，美元升值仍可能侵蝕外國投資人的本幣債報酬。\n\n美國銀行已從奈及利亞公開市場操作票券轉向較長天期債券，目前持有5年期本幣債。該行預計，在1月16日大選後的頭兩次政策會議上，奈及利亞央行合計最多可能降息100個基點。美國銀行的Tatonga Rusike認為，奈及利亞選後將繼續推動改革，預估奈拉將由目前約1美元兌1,400奈拉，在2027年升向1美元兌1,300奈拉。\n\n## 後市觀察\n\n美國11月生產者物價指數（PPI）將於紐約時間週二上午8時30分公布，焦點是消費者物價整體漲勢放緩的情況，是否也出現在上游價格。Trading Economics彙整的市場共識預期，整體PPI將由前月月增0.3%轉為月減0.2%；核心PPI月增率料由0.3%降至0.2%，年增率則預計由5%微升至5.1%。若整體PPI轉弱、核心年增率卻走高，市場仍會關注漲價壓力是否遍及各類商品與服務。聯準會理事Michelle Bowman與紐約聯準銀行總裁John Williams也將於週二發言，投資人可比較兩人的評估與Musalem主張持續緊縮至春季的看法。\n\n銀行股走弱已反映市場對成長的疑慮。週三公布的零售銷售控制組與工業生產，將檢驗需求和產出能否維持。市場預期，11月零售銷售控制組月增率將由0.6%放緩至0.4%，工業生產則可望由前月下滑0.4%轉為上升0.1%。紐約聯準銀行啟動新一輪國庫券購買後，週四將首度按例公布準備金餘額，前值為3.043兆美元。\n\n英格蘭銀行週四決策前，英國家庭的房貸負擔仍重。Rightmove統計，12月新掛牌住宅平均開價月跌2.9%至353,791英鎊。兩年期固定房貸平均利率雖從上月的5.51%降至5.45%，但按全國平均開價、頭期款一成估算，每月還款額仍占平均所得約39%，高於年初的35%。\n\n英國就業與通膨數據都將在決策前公布。英國國家統計局預計12月16日首度隨通膨數據公布季節調整後的消費者物價估計值，方便市場對照未季調數據，判讀單月價格動能。據Bloomberg週一報導，交易員估計升息25個基點的機率約為80%。目前已有初步跡象顯示企業調薪計畫轉趨保守，能源成本向其他物價傳導的跡象也有限。若表決結果接近，市場會更關注總裁Andrew Bailey與其他委員還要看到哪些變化，才會再次調整利率。市場也普遍預期歐洲央行週四會升息25個基點；歐洲央行如何看待眼前能源衝擊以外的通膨，將影響市場對2027年再度升息的預期。\n\n日本週五將在央行決策前公布11月消費者物價指數。市場大致已反映利率將升至1.5%，而短觀調查顯示企業信心在今年緊縮期間仍然增強，焦點在於日本央行決策委員會是否願意很快再升息。澳洲週四的就業報告則要檢驗另一個問題：已升至4.9%的失業率，是否正在削弱需求，且程度足以讓降息提前。\n\n甲骨文雲端銷售超出預期後，美光週四的財報將提供另一個觀察角度：記憶體需求。對評估新資料中心融資成本的債權人而言，關鍵是區分已交付運算容量所反映的現有需求，以及以新借款擴建後才有望取得的營收。",
-      "methodology_note": "利率：採用Bloomberg按日期提供的每日殖利率參考值。殖利率變動與曲線均以同一組每日觀測值計算，確切觀測時間未載明。",
+      "long_thesis_markdown": "## 短天期美債領漲，生產者價格偏強，聯準會仍可能升息\n\n美國經濟數據公布前，10年期美債殖利率約在4.86%，美股期貨受甲骨文財報帶動走高。隨著投資人衡量持續的通膨壓力與AI基礎設施的融資成本，股市未能延續漲勢，標普500指數11個類股全數下跌。美債則由短天期領漲：2年期殖利率下跌3.4個基點至4.68%，10年期收低1.0個基點至4.83%，30年期反而上升0.6個基點至5.23%。10年期與2年期利差擴大2.4個基點至15.7個基點，只扭轉了過去一個月13.7個基點收斂幅度的一部分。\n\n10年期殖利率走低，關鍵在於通膨補償下降：10年期損益兩平通膨率下滑2.1個基點至2.07%，降幅超過實質殖利率上升的1.1個基點，後者來到2.76%。能源成本下滑，其他領域則仍有價格壓力。WTI原油期貨下跌1.81%至每桶76.12美元，一週跌7.50%；布蘭特原油下跌1.77%至每桶83.28美元。彭博報導，荷姆茲海峽雖出現運輸干擾，但有跡象顯示原油仍持續通過海峽。\n\n11月生產者物價數據也呈現這種落差。最終需求價格月減0.1%，10月為月增0.1%，跌幅小於預期的0.2%。汽油價格下跌15.6%，占商品價格跌幅逾八成；服務價格則由前月下跌0.2%轉為上漲0.5%，其中燃料零售商利潤率上升，貢獻超過四成漲幅。扣除食品、能源與貿易服務後，價格連續第二個月上漲0.4%，年增率由4.8%升至4.9%。\n\n只扣除食品與能源的生產者物價指標也月增0.4%，是市場預期的兩倍；10月數據則下修至持平。這項指標的年增率降至4.9%，低於預期的5.1%。運輸與倉儲價格月增0.9%、年增17.5%；11月電子零組件與配件價格大漲12.3%，電腦設備上漲6.3%。用於編製聯準會偏好的個人消費支出（PCE）物價指數的項目漲跌不一：法律服務上漲1.6%，國內線機票持平，醫院服務價格溫和上漲。數據公布後，有幾位經濟學家上調11月核心PCE預估；彭博引述的經濟學家多半預期，月增率將連續第4個月為0.3%。\n\n紐約聯準銀行12月製造業調查也顯示，當地製造商的投入成本與售價漲勢都在加快。隨著訂單與出貨改善，整體景氣指數由7.8升至15.9，高於市場預期的9.5。投入價格指數上升12點至58.0，銷售價格指數上升8點至35.5，為2022年6月以來最高。紐約地區的就業指數升至25.0，創調查新高；ADP另一項每週就業變動數據則顯示，11月29日的就業增量由前次的9,000人降至1,250人。\n\n紐約聯準銀行總裁John Williams週二下午表示，明年進一步緊縮很可能是適當的做法，步調取決於後續數據。他預期關稅與能源價格對通膨的影響終將消退，但在AI需求成長快於供給的領域，價格壓力仍會持續。他也認為，較高利率可限制供給衝擊向其他價格擴散。據彭博報導，週二期貨定價反映，1月下旬會議升息25個基點的機率約80%，3月再升息的機率也超過五成。\n\n期貨仍反映進一步緊縮的預期，美債選擇權市場則有投資人避險，以防高利率拖累成長。據彭博報導，週二公布的未平倉量顯示，兩筆押注10年期殖利率跌破4.70%的交易都是新部位。其中一筆規模為1,600萬美元，週一建立，於1月27日聯準會決策前的週五到期；另一筆於年底到期。整體買盤集中在1月至3月到期的合約，10年期美債買權相對賣權的溢價擴至11月以來最大。花旗策略師David Bieber指出，殖利率跌破5%後，部位已明顯偏向美債上漲與短期利率下行。\n\n紐約時間下午4時公布的10月數據顯示，跨境資金流向明顯逆轉。美國財政部國際資本流動統計（TIC）顯示，長期資本由淨流入1,601億美元轉為淨流出137億美元，市場原預期淨流入1,640億美元。外資債券投資也由淨流入808億美元轉為淨流出228億美元；整體資本仍淨流入191億美元。\n\n## AI舉債受關注，甲骨文大漲未能帶動大盤\n\n甲骨文上漲約10%，但標普500指數下跌1.30%，那斯達克100指數下跌0.86%。摩根大通策略師以金融條件收緊及AI投資面臨風險為由，將2027年底標普500指數目標由8,200點下修至7,700點。信用市場波動較小，美國高收益債與新興市場硬通貨債利差僅小幅擴大。以配息調整後的報酬計，投資等級債券基金LQD上漲0.07%，高收益債券基金HYG下跌0.04%。\n\n市場關注的融資問題不只出在甲骨文。彭博引述《金融時報》報導，輝達給亞馬遜最多一年時間支付AI晶片款項，給Meta的付款期限則為90天。付款期限拉長，減少客戶前期所需現金，也延後輝達收款。Cloudflare則表示，已與一家美國AI公司簽訂為期7年、金額逾86億美元的運算基礎設施合約。高盛研究發現，超大型雲端服務商在2024與2025年上調資本支出計畫時，股價通常受到提振；今年同類公告往往引發股價下跌，這些公司也已略為縮減支出計畫。\n\n科技業今年已籌得的資金規模，也說明了債券交易員為何關注投資人對上調資本支出計畫的反應由正轉負。彭博報導，在一項估算美國股票發行供給增勢的分析中，Anthropic、SpaceX與Alphabet等少數科技公司占股票發行供給逾四成，這些公司今年借款也超過3,400億美元。Anthropocene Fixed Income Institute的資料顯示，截至11月的12個月內，摩根士丹利與高盛各自從資料中心債務交易收取的費用，都超過各自化石燃料與綠色交易的費用總和。兩家分別收取1.95億與1.83億美元，合計占該機構追蹤的資料中心交易費用逾四成。\n\n加拿大央行總裁Tiff Macklem提醒，傳統債務指標未涵蓋部分義務。他指出，規模最大的幾家科技公司，表外承諾已增至原先的十倍以上，規模接近表內債務的3倍，其中包括尚未興建的資料中心合約。部分大型企業也為同一產業內的客戶與供應商提供融資。加拿大銀行的直接曝險不大，但正在增加；銀行也透過放款給可能為AI專案融資的非銀行機構，間接承擔風險。在Macklem提出的壓力情境中，科技股遭拋售後，貸款機構轉趨謹慎，專案因而失去融資，被迫削減的支出再拖累供應鏈其他業者的營收。\n\n## Brightspeed依《破產法》第11章聲請保護，再融資壓力波及債權人\n\n整體高收益債利差變動不大，寬頻業者Brightspeed卻已依美國《破產法》第11章聲請保護，約100億美元債務進入法院監督的重整程序。合計持有Brightspeed最優先順位有擔保債務83%的債權人，已同意為25億美元的破產重整融資（DIP融資）提供兜底，讓公司能在尋找買家期間繼續鋪設光纖。據彭博報導，Apollo Global Management將交出控制權，可能損失逾30億美元。\n\nApollo在2021年宣布以75億美元向Lumen Technologies收購這項業務。當時承諾提供收購融資的銀行，後來因殖利率上升，難以轉售約39億美元債務。Brightspeed在2024年透過債務交換削減11億美元借款，並籌得37億美元新資金。據熟悉交易的人士透露，該次交換將有擔保債務分成數個順位，Apollo持有其中約4億美元的較低順位債務。公司仍面臨建設成本上升，並須與固定無線接取、其他光纖網路及Starlink競爭。\n\n歐洲光纖業的貸款機構在重整較早階段就面臨退出障礙：即使找到買家，貸款條款也可能限制轉讓。熟悉條款的人士告訴彭博，CityFibre對貸款機構擬出售的債權有優先購買權。CityFibre正在尋求第二次重整，要求銀行減記一筆20億英鎊貸款的部分金額，並提供收購所需資金。另有一些光纖業貸款合約既限制將債權直接轉讓給特定投資管理機構，也限制在不變更登記債權人的情況下移轉經濟風險。Strategic Value Partners今年同意支持德國Deutsche Glasfaser業主提出的方案並提供新融資，之後才獲准承接約3.5億歐元曝險。\n\n英格蘭水務監管機構Ofwat核准業者在本十年結束前額外支出31億英鎊，低於13家公司合計申請的43億英鎊。其中South East Water獲准增加3,230萬英鎊支出，明年水費不隨之調高。該公司週一已推遲2.5億英鎊的發債案，即使當時提出的殖利率已在11%左右。Ofwat也要求South East Water、Southern Water、Thames Water與Welsh Water提出改善計畫，以落實既有承諾；進度每半年檢視一次。\n\n穆迪將Icahn Enterprises信評下調兩級，展望列為負向，理由是公司仰賴兼任董事長的控股股東，且流動性仍有不確定性。公司有14億美元債券於5月到期，另有24億美元債務於2029年到期。據彭博報導，其2029年到期、票息10%的美元債報每1美元面額54.3美分，創歷史低點；部分債券持有人已聘請顧問。\n\n隨著到期日接近，困境債基金可評估的標的增加。彭博美國公司高收益債指數中，約有1,000億美元在2027年至2031年間到期的債務，交易價格已反映財務困境。Preqin估計，9月困境債基金有689億美元資金可供投資；截至11月30日，另有117檔投資工具尋求募集約510億美元。惠譽預估，2027年北美槓桿貸款違約率將上升約1個百分點至5.5%–6.0%，債券違約率則上升約0.5個百分點至3.0%–3.5%。隨著借款人希望在法院程序之外爭取時間，惠譽也預期再次換債和重整的案例將增加。\n\n## 借款人利息保障倍數下滑，CLO經理人轉向私募貸款\n\n用於企業收購的貸款供給不足，改變了擔保貸款憑證（CLO）的資產組合。巴克萊在12月14日的報告中指出，美國CLO平均超額報酬已由2023年略低於15%降至1.4%。黑石與Sona Asset Management在歐洲推出結合私募信貸與其他貸款的CLO。據KBRA資料，兩筆交易的平均資產利差分別略低於4%和4.4%，高於彭博資料所示傳統歐洲CLO的約3.5%。這兩筆交易的融資成本與傳統CLO大致相當，因此較高的資產利差不致被較高的融資成本抵銷。\n\nCLO經理人也在調整發行結構。據彭博統計，第四季有23筆歐洲CLO拆分BBB級分券，數量接近一年前的3倍，反映籌組機構希望吸引更多投資等級買家。德意志銀行則指出，部分單A級分券拆分與美國保險監管規則調整有關。Apollo另為保險業者設計了多資產投組證券（Multi-Asset Portfolio Securities），已發行約400億美元，計畫明年再發行至少300億美元。隨著CLO利差收斂，Apollo旗下保險公司Athene已逐步將部分CLO持倉轉入這類新證券。\n\n對直接放款機構而言，聯準會政策轉向考驗的是借款人支付利息的能力。ZCG的Jeddy Lee指出，2024至2025年間承作的貸款，利息保障倍數已降到2倍以下，雖然已公布的信用數據尚未顯示這批貸款出現明顯壓力。他說，當時許多貸款是基於利率會繼續下降的假設承作。距離到期還有數年，他預期壓力會先反映在利息保障倍數走低、財務約款重訂，以及借款人選擇將未付利息併入本金。修改條款、展延與財務贊助方提供支持，都能替借款人爭取時間，不一定會立即觸發再融資或違約。\n\n## 智利意外升息，歐洲評估緊縮步調\n\n智利央行週二稍晚將政策利率升至4.75%，為2022年以來首次升息。彭博調查的22位經濟學家中，有18位原預期維持在4.50%。四位決策委員支持升息25個基點，第五位主張升息50個基點。智利披索貶值推高進口成本，11月通膨年增率升至4.8%；央行因此指出，政策利率路徑可能高於先前預估。央行預期通膨未來數月將在5%左右徘徊，並於2028年年中回到3%。決議前，披索收在1美元兌1,019披索。富國銀行策略師Alvaro Vivanco預期，利率曲線將反映約50個基點的進一步升息。Pantheon Macroeconomics的Andrés Abadía認為1月仍有升息空間，但在失業率達10%的情況下，質疑經濟還能承受多大幅度的緊縮。\n\n匈牙利央行連續第四個月將利率維持在5.50%，但降息在決策會議上已失去支持。11月有10位委員中的3位支持降息，這次則一致決定按兵不動；總裁Mihaly Varga表示，委員會這次未考慮其他選項。央行將2027年通膨預測由3.1%上調至3.6%，預期通膨自2028年下半年起回到2.5%目標。福林在Varga發言後收回部分跌幅。\n\n巴西央行會議紀錄顯示，決策委員認為經濟成長放緩得比預期快，但由於通膨預期惡化，仍一致認為限制性政策須維持更久。央行上週將Selic利率維持在13.75%，並上調政策評估期所對應的2028年第二季通膨預測至3.6%，高於3%的目標。桑坦德巴西的Marco Antonio Caruso指出，同一季由市場定價的品項，價格漲幅預估仍為3.4%，顯示需求轉弱抵銷了部分本幣貶值壓力。他仍預期央行會在6月恢復降息。\n\n南非遠期利率協議反映，1月28日升息25個基點的隱含機率由週二稍早的72%降至68%。通膨年增率如預期由5.2%升至5.4%，核心通膨為4.3%，高於預測。不過，南非經濟研究局調查顯示，受訪者對兩年後的通膨預期由3.9%降至3.8%，卻將2027年預估由4.1%上調至4.3%。南非央行另一項研究發現，貨幣政策處於限制性水準時，政府債務偏高會推升資金成本、使信用更難取得，從而加劇民間投資下滑。\n\n摩洛哥央行連續第七季將利率維持在2.25%，以評估計畫中的調薪及降低主食價格措施所帶來的影響。\n\n成熟市場方面，據彭博報導，德國10年期公債殖利率上升約1個基點至3.11%，英國同天期殖利率則下跌約2個基點至4.97%。英國央行週四決策前，最新數據顯示失業率意外上升，薪資成長放緩。\n\n歐元區方面，歐洲議會有447位議員投票支持Pablo Hernández de Cos接任歐洲央行總裁。表決不具約束力，預料歐洲各國領袖將於週三最終批准人事案，Hernández de Cos則預計於2月8日接任。法國巴黎銀行富通的經濟學家Luca Pennarola認為，即將卸任的總裁Christine Lagarde沒有太大誘因引導市場對3月會議的預期；屆時央行將發布新一輪預測。彭博調查的經濟學家預期3月升息，彭博週二報導的市場定價則顯示機率約為65%。\n\n## 本幣債高殖利率吸引買盤，亞洲借款人面臨再融資考驗\n\n印尼10年期公債殖利率週一上升7個基點至8.14%，為2020年4月以來最高，較年初高出逾200個基點。據彭博報導，外資今年仍淨買入近40億美元的印尼債券，其中近三分之二集中在本季。Aberdeen與Robeco認為，殖利率來到這些水準，已開始浮現投資價值。印尼盾今年貶值近10%，使以美元衡量報酬的投資人持有印尼債券虧損近13%。Mirae Asset Sekuritas Indonesia的Jessica Tasijawa認為，若印尼盾進一步走弱，迫使央行持續緊縮，10年期殖利率可能在2027年下半年升至8.75%。\n\n貝萊德的Pablo Goldberg認為，隨著美國利率與美元的壓力減退，2027年新興市場債券有望出現更廣泛的回升；部分國家的外匯存底、對外收支及財政狀況已有改善。彭博指數顯示，新興市場硬通貨債今年下跌1.9%，本幣債則上漲4.1%。Goldberg預期外部壓力會延續至2027年初，而今年暫緩發行的借款人可望在1月增加發債。\n\n國際貨幣基金（IMF）表示，埃及目前沒有外部資金缺口，也未就80億美元方案結束後的接續安排展開討論。埃及11月通膨升至14.3%，IMF敦促當局維持足以壓低通膨的緊縮政策。尚比亞則在承諾抑制赤字後，獲IMF核准14.3億美元方案。\n\n南韓外資淨賣出2.8兆韓元的Kospi成分股，韓元兌美元一度貶值1.5%。Kospi收跌2.4%，較盤中低點回升，但銀行股指標跌近7%。NH Investment & Securities表示，前五大銀行的平均存放款利差已跌破100個基點，是2022年開始揭露數據以來首見。該公司交易員Joe Cho指出，南韓殖利率曲線也出現27個月來首次倒掛，使銀行股進一步承壓。\n\n在中國，國有開發商科學城（廣州）投資集團否認尋求銀行貸款展期的傳聞後，約1,000位投資人上週參與了公司電話會議。公司在12月9日的公告中表示，所有銀行貸款本金與利息均已按時支付。據與會人士透露，高層在會中表示，公司仍能取得融資與政府資金，但產業園區租金已不足以支付相關貸款利息。一位與會者提到，公司今年已取得約90億元人民幣的新授信額度，也在與銀行討論明年到期的境外債券如何再融資。\n\n珠海華發出現財務吃緊的跡象後，市場對政府支持的疑慮已波及其他廣東發行人。廣州知識城一檔美元債自10月下旬以來走跌，報每1美元面額約85美分。據彭博報導，截至12月14日，廣東國有借款人的境內債券餘額約1.5兆元人民幣，平均殖利率已接近4%，發行時的平均票息則為2.3%。廣東相關地方政府融資平台11月僅發行28億元人民幣的境內債，約為上年同期的一成。與此同時，北京整治地方隱性債務，官員因投融資決策而遭追究紀律責任的風險也在上升。彭博估算，前三季廣義財政支出下降3.5%；11月工業產出年增率放緩至4.6%，低於彭博調查中除一位受訪者外的所有預測。\n\n菲律賓開發商Vista Land & Lifescapes面臨一筆31.7億菲律賓披索零售債券的付款期限，寬限期於週二屆滿。公司先前表示，希望以股東提供的資金支付款項。其規模4.5億美元、2029年到期的美元債每1美元面額下跌15美分，創單次跌幅紀錄，報37.2美分；規模4.2億美元、2027年7月到期的美元債則變動不大，報每1美元面額66.5美分。公司另有91億菲律賓披索的票據將於12月29日到期。\n\n## 後市觀察\n\n紐約地區製造業調查優於預期後，美債交易員將從週三公布的零售銷售及工業生產數據，觀察全美需求與產出的變化。美國11月零售銷售控制組數據將於紐約時間上午8時30分公布，市場預期月增0.4%，前次月增0.6%；上午9時15分公布的工業生產預期月增0.1%，前次月減0.4%。聯準會理事Michelle Bowman預定上午9時發言。12月23日公布的核心PCE物價指數，則將顯示上游價格壓力有多少傳導至聯準會關注的通膨指標。\n\n印尼央行週三決策前，經濟學家對維持利率在6%或升息25個基點的看法各占一半。市場將觀察較高的借款成本能否穩住印尼盾，同時維持本幣債的吸引力。瑞典央行同日料將維持利率在2%，其利率路徑預測將顯示決策者如何權衡瑞典克朗走弱、燃料價格上升，以及11月核心通膨僅0.2%的情況。智利央行也將在週三公布最新預測，進一步說明在經濟活動萎縮之際，通膨預計如何回到目標。\n\n投資人預期歐洲央行與英國央行將在週四升息，日本央行則將於週五升息。英國公債市場將從投票結果與政策指引判斷，就業與薪資數據轉弱是否影響決策委員對繼續升息的支持。日本方面，市場定價已大致反映利率將升至1.50%；投票結果與總裁植田和男對融資環境的評估，將有助判斷日本央行能否維持近期約每3個月升息一次的步調。\n\n美中關稅休戰仍將於1月10日到期。美國貿易代表Jamieson Greer在二十國集團（G20）會議上表示，他預期雙方會在到期前續約，但希望此後每次延長的期限更短。延長多久，關係到企業如何定價與下單備貨；聯準會同時也在觀察關稅壓力是否擴散至更廣泛的物價。",
+      "methodology_note": "利率採用彭博每日殖利率參考值。變動幅度與殖利率曲線以同一組每日觀察值為準，未指定確切觀察時間。",
       "overall_summary": {
-        "headline": "美股回吐早盤漲幅，美債走高",
-        "session_narrative": "標普500指數週一早盤一度漲近1%，但在紐約時間中午前後回吐漲幅，美債殖利率同時觸及盤中低點。投資人正在衡量聯準會還會緊縮多少，賣壓從科技股蔓延至銀行股，又加深了市場對經濟成長的疑慮。標普500終場下跌1.15%。\n\n5年期美債領漲，殖利率下跌5.54個基點至4.69%。10年期殖利率下跌4.98個基點至4.84%，其中實質殖利率下降2.94個基點，損益兩平通膨率下降2.04個基點。2年與10年期利差當日僅收斂0.13個基點至13.28個基點，過去一個月已收斂16.05個基點。聖路易聯準銀行總裁Alberto Musalem表示，若經濟維持強勁、勞動市場保持平衡，可能還須再升息幾次。週二的生產者物價數據及聯準會官員談話，將為這項展望提供下一步線索。\n\n美國投資等級債、非投資等級債及新興市場硬通貨債的信用利差均小幅擴大。美股收盤後，甲骨文公布優於預期的雲端基礎設施營收，違約保護成本隨之下降。新增AI融資的成本仍高：TeraWulf擬發行52.5億美元債券，初步討論的殖利率約為11%，Anthropic同意負擔約8.6%利率以上的利息差額。",
-        "summary": "實質殖利率與通膨補償同步下降，帶動10年期美債殖利率下跌4.98個基點至4.84%。"
+        "headline": "短天期美債領漲，核心生產者價格偏強，聯準會仍可能升息",
+        "session_narrative": "紐約交易時段，短天期美債領漲。2年期殖利率下跌3.4個基點至4.68%，10年期下跌1.0個基點至4.83%，30年期則上升0.6個基點至5.23%。10年期與2年期利差擴大2.4個基點至15.7個基點，只扭轉了過去一個月的部分收斂幅度。10年期損益兩平通膨率下降2.1個基點至2.07%，抵銷了實質殖利率上升1.1個基點至2.76%的影響，且有餘。消息指出原油仍持續通過荷姆茲海峽，WTI與布蘭特油價雙雙下跌。\n\n汽油降價使11月生產者物價月減0.1%，跌幅小於預期；扣除食品、能源與貿易服務後，價格則連續第二個月上漲0.4%。數據公布後，有幾位經濟學家上調核心PCE預估。紐約聯準銀行總裁John Williams認為，明年進一步緊縮很可能是適當的做法，因為AI需求成長快於供給的領域仍有價格壓力。期貨定價反映1月升息25個基點的機率約80%，美債選擇權市場則出現押注10年期殖利率跌破4.70%的新部位。\n\n儘管甲骨文大漲約10%，投資人仍在衡量持續的通膨壓力與AI基礎設施的融資成本，標普500指數11個類股全數下跌。美國高收益債與新興市場硬通貨債利差小幅擴大。Brightspeed依《破產法》第11章聲請保護，涉及約100億美元債務，貸款機構承諾為25億美元的重整融資提供兜底。智利披索貶值推高進口成本後，智利央行出乎市場預料將政策利率升至4.75%，為2022年以來首次升息。",
+        "summary": "30年期美債殖利率上升0.6個基點至5.23%；10年期實質殖利率也走高，但通膨補償下降，拉低了10年期名目殖利率。"
       },
       "section_summaries": [
         {
           "market_read": "",
           "next_check": "",
-          "section_title": "美股回吐早盤漲幅，美債走高",
-          "summary": "美股回吐早盤漲幅，賣壓從科技股蔓延至銀行股，美債隨之走高，以5年期殖利率下跌5.54個基點最為顯著。10年期實質殖利率與通膨補償同步走低，帶動名目殖利率下滑，有別於上週五實質殖利率上升的情況。2年與10年期利差當日變動不大，過去一個月已收斂16.05個基點。選擇權交易押注10年期殖利率在年底前或到1月下旬降至4.70%；聯準會官員Alberto Musalem則認為，若經濟維持強勁，仍有進一步升息的空間。"
+          "section_title": "短天期美債領漲，生產者價格偏強，聯準會仍可能升息",
+          "summary": "2年期美債殖利率下跌3.4個基點，30年期則上升0.6個基點。10年期通膨補償下降的幅度超過實質殖利率的升幅，使名目殖利率下跌1.0個基點。汽油降價拉低整體生產者物價，但服務價格上升0.5%，紐約製造商回報的成本與售價也都加速上漲。期貨反映1月升息機率約80%，美債選擇權則出現押注10年期殖利率跌破4.70%的新部位。"
         },
         {
           "market_read": "",
           "next_check": "",
-          "section_title": "短期國庫券標售殖利率上升，監管機構擬加強掌握債市槓桿",
-          "summary": "3個月及6個月期美國國庫券的得標殖利率均高於前次，適逢紐約聯準銀行重啟國庫券購買，以維持貨幣市場正常運作。金融穩定委員會另提出六項追蹤主權債市場非銀行風險的指標。由於跨境附買回交易可能使監管機構難以掌握整體槓桿，委員會也徵詢市場意見，了解如何追蹤擁擠交易及擔保品折扣。"
+          "section_title": "AI舉債受關注，甲骨文大漲未能帶動大盤",
+          "summary": "甲骨文上漲約10%，但標普500指數下跌1.30%，美國高收益債與新興市場硬通貨債利差小幅擴大。據報導，輝達給亞馬遜最多一年、給Meta 90天支付AI晶片款項。加拿大央行總裁Tiff Macklem指出，最大的幾家科技公司表外承諾已增至表內債務的近3倍，其中包括尚未興建的資料中心合約。"
         },
         {
           "market_read": "",
           "next_check": "",
-          "section_title": "甲骨文信用利差收斂，AI新債融資成本仍高",
-          "summary": "美國投資等級債、非投資等級債及新興市場硬通貨債的信用利差均小幅擴大。美股收盤後，甲骨文公布雲端基礎設施營收超過原先的兩倍、優於預期，違約保護成本隨之下降。為擴增運算容量籌資的成本仍高：TeraWulf擬發行52.5億美元債券，初步討論的殖利率約為11%，Anthropic將負擔約8.6%利率以上的利息差額。"
+          "section_title": "Brightspeed依《破產法》第11章聲請保護，再融資壓力波及債權人",
+          "summary": "Brightspeed在2024年進行債務交換後，仍未能避免法院重整，約100億美元債務進入第11章程序。優先順位債權人同意為25億美元的重整融資兜底，使公司能在尋找買家期間繼續鋪設光纖。歐洲方面，CityFibre正尋求第二次重整，並對貸款機構擬出售的債權享有優先購買權。South East Water即使提出接近11%的殖利率，仍推遲了2.5億英鎊的發債案。"
         },
         {
           "market_read": "",
           "next_check": "",
-          "section_title": "資產出售挹注資金，Vista Land與Telesat爭取時間",
-          "summary": "BP同意以最高36億美元出售英國北海業務，Engie則將出售法國天然氣儲存業務的部分股權，使淨金融負債減少13億歐元。Vista Land有一筆31.7億披索的債券款項待付，寬限期於週二屆滿。Telesat既有衛星業務的債權人同意暫緩行使債權至1月18日，加拿大政府仍未決定是否再提供資金。"
+          "section_title": "借款人利息保障倍數下滑，CLO經理人轉向私募貸款",
+          "summary": "美國CLO平均超額報酬已從2023年略低於15%降至1.4%，收購融資貸款供給不足也改變了經理人的買進標的。黑石與Sona在歐洲推出的交易結合私募信貸與其他貸款，籌資成本與傳統CLO大致相當，資產利差卻更寬。直接放款方面，ZCG指出，2024至2025年間承作的貸款利息保障倍數已降到2倍以下；在貸款到期前，壓力可能先反映在財務約款重訂與利息遞延。"
         },
         {
           "market_read": "",
           "next_check": "",
-          "section_title": "預算左右公債定價，比利時公債走勢背離德債",
-          "summary": "德國與英國公債走高，但比利時預算談判破裂、總理Bart De Wever辭職後，比利時10年期公債相對德債的利差擴大5個基點至94個基點。英國泰晤士水務的債權人提出無須政府出資的紓困方案，但黃金股所附帶的監督權可能被認定為公部門控制。"
+          "section_title": "智利意外升息，歐洲評估緊縮步調",
+          "summary": "智利披索貶值推高進口成本，通膨升至4.8%。在多數經濟學家預期利率不變之際，智利央行將政策利率升至4.75%。匈牙利央行11月曾有委員支持降息，這次一致決議維持利率不變；巴西央行則表示，即使經濟放緩快於預期，仍須更長時間維持限制性政策。英國央行決策前，勞動市場數據轉弱；市場定價反映歐洲央行3月升息機率約65%。"
         },
         {
           "market_read": "",
           "next_check": "",
-          "section_title": "短觀調查強化日本升息預期，亞洲各地利率走向不一",
-          "summary": "日本大型製造業信心升至1991年以來最高，強化市場對日本央行週五升息至1.5%的預期。澳洲失業率上升、信心轉弱，澳洲國民銀行將預測的首次降息時點提前至5月。印度通膨連續第二個月高於央行6%的上限，但低於市場預期，10年期公債殖利率隨之下降。"
-        },
-        {
-          "market_read": "",
-          "next_check": "",
-          "section_title": "美元走強，考驗邊境市場本幣債",
-          "summary": "美元走強，多數新興市場貨幣走弱。尚比亞與奈及利亞本幣債自11月以來雖回吐部分漲幅，今年以來的報酬仍分別達28%與20%，高於涵蓋範圍較廣的新興市場指數的4%。美國銀行已從奈及利亞票券轉向較長天期的本幣債，認為奈及利亞央行在1月16日大選後的頭兩次會議上，合計最多可能降息100個基點。"
+          "section_title": "本幣債高殖利率吸引買盤，亞洲借款人面臨再融資考驗",
+          "summary": "印尼10年期公債殖利率升至8.14%。儘管印尼盾走弱，使以美元計算報酬的投資人蒙受虧損，外資今年仍買入近40億美元的印尼債券。廣東的科學城（廣州）投資集團否認尋求銀行貸款展期，但高層告訴投資人，產業園區租金已不足以支付利息。菲律賓開發商Vista Land一筆披索債券的付款寬限期將屆滿，其2029年到期美元債跌至每1美元面額37.2美分。"
         },
         {
           "market_read": "",
           "next_check": "",
           "section_title": "後市觀察",
-          "summary": "週二的美國生產者物價數據與聯準會官員談話，將檢驗是否有理由進一步緊縮；週三的零售銷售與工業生產則可看出需求及產出能否維持。市場預期英格蘭銀行與歐洲央行週四升息。日本週五將公布通膨數據及央行決策；市場預期利率將升至1.5%，焦點是日本央行最快何時可能再升息。"
+          "summary": "紐約地區製造業調查表現強勁後，週三公布的美國零售銷售與工業生產數據將提供全國需求與產出的最新情況。12月23日公布的核心PCE將顯示，生產者價格壓力有多少傳導至聯準會偏好的通膨指標。經濟學家對印尼央行是否升息看法各半，市場則預期歐洲央行、英國央行與日本央行將在本週稍晚升息。美中若未續約，關稅休戰將於1月10日到期。"
         }
       ],
       "watch_events": [
         {
           "category": "美國通膨",
-          "date": "週二美東時間上午8時30分（PPI）",
-          "market_implication": "若核心PPI高於預期，市場可能更確信聯準會將繼續升息，推高短天期美債殖利率。",
-          "market_trigger": "市場預期整體PPI月減0.2%，核心PPI年增率則微升至5.1%。",
-          "title": "美國生產者物價與聯準會政策展望",
-          "watch_line": "觀察整體價格壓力緩和的情況，是否也見於核心生產者物價。"
+          "date": "12月23日",
+          "market_implication": "若數據再度偏強，將強化1月升息預期，使短天期美債殖利率面臨上行壓力。",
+          "market_trigger": "若月增率連續第4個月為0.3%，就符合生產者物價報告公布後媒體引述的多數預估。",
+          "title": "美國11月核心PCE物價指數",
+          "watch_line": "觀察11月生產者價格壓力有多少傳導至聯準會偏好的通膨指標。"
+        },
+        {
+          "category": "貨幣政策",
+          "date": "週三",
+          "market_implication": "印尼盾若趨穩，將減輕匯率對外資持有本幣債報酬的拖累；若繼續走弱，債券殖利率可能進一步上升。",
+          "market_trigger": "若印尼央行升息，觀察印尼盾是回穩還是繼續走弱。",
+          "title": "印尼央行利率決策",
+          "watch_line": "經濟學家對維持利率在6%或升息25個基點的看法各半。"
         },
         {
           "category": "貨幣政策",
           "date": "週五",
-          "market_implication": "若日本央行釋出可能提早再升息的訊號，短天期日本公債殖利率將面臨上行壓力。",
-          "market_trigger": "留意11月消費者物價指數與日本央行的政策指引，是否暗示在本次預期中的升息後不久還會再升息。",
-          "title": "日本消費者物價與央行決策",
-          "watch_line": "市場大致已反映利率將升至1.5%，焦點是日本央行多快可能再出手。"
-        },
-        {
-          "category": "企業信用",
-          "date": "週四",
-          "market_implication": "若記憶體需求強勁，債權人將有更多證據可評估目前的AI需求；新資料中心的債務仍仰賴未來營收。",
-          "market_trigger": "觀察美光財報是否也顯示記憶體需求強勁。",
-          "title": "美光財報與AI融資",
-          "watch_line": "甲骨文雲端銷售優於預期後，美光財報將從記憶體需求提供另一個觀察角度。"
+          "market_implication": "若日本央行釋出可維持這一升息步調的訊號，將支撐日本短天期殖利率走高。",
+          "market_trigger": "觀察植田和男對融資環境的評估，是否顯示日本央行仍可維持近期約每3個月升息一次的步調。",
+          "title": "日本央行利率決策",
+          "watch_line": "市場已大致反映利率升至1.50%，焦點在投票結果與總裁植田和男的政策指引。"
         }
       ]
     }
   },
   "long_thesis": {
-    "english_markdown": "## Treasuries Rally as Stocks Shed Their Early Gains\n\nTreasuries gained as a morning advance in U.S. stocks gave way to a selloff. The S&P 500 had been up nearly 1%, and West Texas Intermediate crude had risen as much as 1.7%. By around midday in New York, the stock index had erased its gain, oil had given back much of its rise, and Treasury yields had reached their session lows, according to Bloomberg. The 10-year yield finished 5.0 bp lower at 4.84%. The S&P 500 lost 1.15%, while WTI held on to a 0.14% gain at $77.31 a barrel.\n\nSelling spread beyond the technology shares that investors were watching ahead of Oracle’s earnings. The Nasdaq 100 fell 1.37% and the Philadelphia Semiconductor Index lost 3.07%, but bank shares also extended a decline that had left the KBW Bank Index in a bear market last week. JPMorgan Chase fell 2.9% and Bank of America lost 2.4%. The retreat in lenders added a growth dimension to the selloff as investors weighed how much further the Federal Reserve might raise borrowing costs. BNY Investments’ Brendan Murphy said the equity weakness was restoring Treasuries’ role as a hedge against stock losses.\n\nLonger maturities led at points in the session, but at the close the 5-year was the strongest of the benchmark notes and bonds: its yield fell 5.5 bp to 4.69%. The 2-year dropped 4.9 bp to 4.71%, and the 30-year fell 4.6 bp to 5.23%, its lowest closing level since late August. The 2- to 10-year spread narrowed just 0.1 bp to 13.3 bp, while the 2- to 30-year spread edged 0.2 bp wider to 51.7 bp. The flattening is clearer over a longer horizon: the 2- to 10-year spread has narrowed 16.1 bp over the past month, during which the 10-year yield fell 29.2 bp.\n\nMonday’s decline in the 10-year yield drew on both components. The inflation-adjusted yield fell 2.9 bp to 2.75%, and breakeven inflation, a measure of the compensation investors demand for inflation, eased 2.0 bp to 2.09%. That differed from Friday, when a fall in inflation compensation outweighed a rise in the real yield. Bloomberg reported large trades in options on the 10-year Treasury note. The trades targeted a yield of 4.70% by year-end or late January. Separately, at least seven major banks, including Bank of America, Goldman Sachs and JPMorgan, argued in weekly research that the Fed’s tightening outlook would narrow gaps between shorter and longer yields.\n\nSt. Louis Fed President Alberto Musalem said the Fed had more work to do through the spring. He sees a few more increases if the economy stays strong and the labor market remains balanced, and judges current rates still stimulative. He pointed to demand from the build-out of AI infrastructure as a source of inflation alongside supply shocks. If the economy cools and inflation recedes more quickly, policy would adjust, he said. Most Fed officials projected at least two more hikes next year after last week’s quarter-point increase.\n\nIn Canada, cheaper gasoline accounted for most of the drop in annual inflation to 2.4% in November from 3.1% in October. Statistics Canada said gasoline prices fell 13.6% on the month, slowing their annual rise to 11.1% from 30.9%. Excluding gasoline, inflation eased only to 2.0% from 2.2%. Factory sales were still growing in volume terms in October. Sales rose 2.0% on the month to a record C$82.3 billion, with a 1.1% gain in constant dollars.\n\nIn a separate development over Fed independence, National Economic Council Director Kevin Hassett told Governor Lisa Cook he had been informed there was no active Justice Department criminal investigation into her. Hassett said civil attorneys from the department were expected to assist a White House panel considering whether to recommend that President Donald Trump remove her for cause. Cook denied the mortgage allegations and declined to attend Monday’s proceeding, with her lawyer questioning its fairness. The Supreme Court blocked Trump’s earlier removal attempt on due-process grounds without deciding whether the alleged conduct would constitute cause.\n\n## Bill Yields Rise as Regulators Seek a Clearer View of Bond Leverage\n\nTreasury bill auctions cleared at higher yields even as coupon yields fell. The 3-month bill sold at 4.280%, up from 4.255% at the previous auction and above the 4.2143% consensus reported by Finviz. The 6-month bill cleared at 4.435%, up from 4.390%. The Treasury drew bids for 2.72 times the $95 billion of 13-week bills on offer and 2.76 times the $82 billion of 26-week bills. The mix of buyers differed more than the coverage ratios. Indirect bidders took 56.8% of competitive awards at six months against 52.3% at three months. Primary dealers took 30.9% and 38.4%, respectively.\n\nThe sales came at the start of the New York Fed’s scheduled resumption of reserve-management bill purchases. Barclays’ Samuel Earl sees a good chance the Fed will raise those purchases to $20 billion in the mid-January to mid-February schedule, from $10 billion in the first month. The purchases are intended to support money-market functioning while the policy rate is set separately. Bloomberg’s Odd Lots noted that borrowing at the Fed’s discount window had receded since the November failure of United Fidelity Bank but remained above levels seen earlier in the year.\n\nThe Financial Stability Board proposed six core measures for tracking nonbank risk across major sovereign bond markets, including exposures, potential losses and leverage. Its consultation, open through February 19, also seeks views on measuring crowded positions and repo haircuts, the discounts lenders apply to collateral. In repo, regulators can generally see transactions involving domestic counterparties, but trades between two foreign firms may escape their view. That matters when funds borrow in one jurisdiction against bonds issued in another.\n\nU.S. Treasury basis-trade positions had reached about $1.3 trillion in January before falling back. The FSB credited leveraged strategies with supporting liquidity and price discovery in normal markets, while pointing to the risk that rapid exits amplify selling. A rush to raise cash unwound the Treasury trade in March 2020, and hedge-fund exits more recently amplified a repricing in French government bonds. The FSB left the frequency of reporting unspecified.\n\n## Oracle’s Credit Rally Meets an Expensive Test for New AI Debt\n\nU.S. investment-grade, U.S. high-yield and hard-currency emerging-market spreads all widened modestly on Monday. The Treasury rally helped the investment-grade bond fund LQD return 0.20%, while high-yield fund HYG returned minus 0.03%. Oracle then offered a more encouraging reading on one heavily traded corner of the market after reporting results following the U.S. equity close.\n\nThe cost of insuring Oracle’s debt against default for five years fell as much as 20 bp to 375.8 bp, the lowest since December 3, according to ICE Data Services. The spread on its 6.85% bonds due in 2066 tightened about 24 bp to 393 bp, according to Trace. That left a large premium on one of the most actively traded bonds of the biggest corporate issuer in Bloomberg’s high-grade index: Oracle has about $124.5 billion of debt outstanding, and the index’s average spread was 97 bp as of Friday’s close.\n\nOracle’s revenue rose 38% to $22.1 billion. Cloud infrastructure sales more than doubled to $10 billion, above the $9.06 billion analysts had expected. The beat gave creditors evidence of progress delivering capacity for customers such as OpenAI, a central question for a company borrowing heavily to build data centers. Default protection also became cheaper for Nvidia and Meta, while it became more expensive for CoreWeave and SpaceX.\n\nThe cost of raising new money for that build-out was evident in TeraWulf’s proposed $5.25 billion junk-bond sale. The company plans to use the proceeds to build a data center in Hawesville, Kentucky, that Anthropic has leased for 20 years. Initial pricing discussions pointed to a yield of about 11%, according to people familiar with the offering. Anthropic agreed to cover interest costs above about 8.6%, so TeraWulf can offer bondholders a higher yield without bearing the full increase itself. A regulatory filing on Monday put TeraWulf’s assumed interest rate, net of covered costs, at 8.56%.\n\nThat subsidy sits alongside a separate credit support agreement. Google agreed last month to backstop about $19 billion of Anthropic lease commitments, with the backstop set to end if Anthropic attains specified investment-grade ratings and maintains them for at least three months. The proposed bond sale already had enough orders to cover its size, the people said, and the Morgan Stanley-led banks expect to finish it Wednesday. TeraWulf’s $3.2 billion sale in 2025, which also relied on a Google backstop, yielded 7.75% and is trading above par. Last week, Applied Digital paid about 9.6% for a Meta-linked project, more than 2.6 percentage points above what it paid a few months earlier for a different site and customer.\n\nInsurers are looking for their own way to distribute the risk of the build-out. About half a dozen brokers have held preliminary talks with investors about catastrophe bonds for data centers since the start of 2026, according to Sidney Rostan of SCOR Investment Partners. He said a first deal could emerge around the middle of next year, though his firm had yet to receive a detailed proposal. An equipped site can cost as much as $40 billion, according to Howden, concentrating exposure at a handful of facilities instead of across the many properties that typically underpin a catastrophe bond. Rostan said a bond triggered by a physical measure such as wind speed could ease the difficulty of modeling the damage an individual site would suffer. Investors would still put principal at risk if the agreed threshold were met.\n\n## Asset Sales Raise Cash as Vista Land and Telesat Seek Time\n\nBP agreed to sell its UK North Sea operations to Serica Energy for as much as $3.6 billion. The sale advances Chief Executive Meg O’Neill’s drive to simplify the company and repair its balance sheet. BP has reduced net debt to $13.9 billion and suspended buybacks this year, but a broader measure that includes hybrids, leases and Deepwater Horizon liabilities stood at $44.3 billion at the end of September. The company expects that figure to fall to $33 billion–$35 billion by year-end. At Tuesday’s strategy presentation, investors are looking for the debt and cash-flow conditions that would allow payouts to resume, particularly if oil prices stay below the levels that helped fund this year’s balance-sheet repair.\n\nEngie agreed to sell a 30% stake in its French gas-storage business to Caisse des Dépôts et Consignations. The sale will reduce net financial debt by €1.3 billion as the utility shifts spending toward electricity infrastructure. An agreement for Belgium to acquire nuclear activities from Engie and Electrabel was separately put on hold after the Belgian government collapsed. The parties’ letter of intent remains in effect through June 30, 2027.\n\nIn the Philippines, PhilRatings cut its rating on 6 billion pesos of Vista Land & Lifescapes bonds to PRS Ca− with a negative outlook from PRS Aaa with a stable outlook. The downgrade puts the rated notes near default on the agency’s scale. Vista Land is seeking to settle a separate 3.17 billion-peso bond payment within a grace period that expires Tuesday. The developer said it was working to pay with shareholder funds; PhilRatings said it still had no definite timetable or progress update on those advances.\n\nCanada’s industry minister, Mélanie Joly, said Ottawa would continue to champion satellite operator Telesat as part of its push for control over domestic communications, but said no decision had been made on further funding. The federal government’s C$2.14 billion loan in 2024 went to the low-Earth-orbit subsidiary developing Lightspeed, which is expected to start service in 2028. The more immediate debt problem sits in the legacy satellite business. Its lenders agreed to refrain from enforcement through January 18, and S&P lowered Telesat Geo to D because it treated the short maturity extension as tantamount to default.\n\n## Belgian Debt Breaks With Bunds as Budgets Drive Sovereign Pricing\n\nGerman and British government bonds rallied alongside Treasuries. Germany’s 10-year yield declined 3 bp to 3.09% and Britain’s fell 4 bp to 4.99%, according to Bloomberg. Belgium moved the other way in its first session after Prime Minister Bart De Wever resigned on Saturday. The premium on Belgian 10-year bonds over Bunds widened 5 bp to 94 bp after talks on how to close a €10 billion budget gap by 2029 broke down. Four parties in the outgoing five-party coalition signaled they were willing to keep working together. The central bank projects the deficit will reach 5.7% of GDP in 2028, up from 5.2% in 2025. In France, Prime Minister Sébastien Lecornu survived a no-confidence vote after Marine Le Pen’s party backed away from toppling the government, allowing the budget process to continue.\n\nHungary’s parliament approved a 2027 budget that targets a deficit of 4.9% of GDP, down from more than 7% this year. Its net financing need is set to fall faster, to 3.9% of GDP from 9.2%, with €10 billion of European Union aid expected this month to reinforce cash buffers. The plan calls for sharply lower forint debt sales and €8.2 billion of international bonds, mostly in euros and dollars. The debt agency also plans to start preparing its borrowing framework for eventual entry into the exchange-rate mechanism that precedes euro adoption.\n\nIn Britain, creditors trying to take control of Thames Water have offered the government a golden share alongside a plan to write off billions of pounds of debt and provide more than £10 billion in new equity and financing. They say the rescue would require no government funding. But the proposed share would give ministers oversight and powers to enforce commitments from new owners, rights that could count as public control under the Office for National Statistics’ classification rules. Its review, due to conclude in Q1 2027, covers English water companies. The Office for Budget Responsibility estimates that bringing the sector onto the public balance sheet could lift public sector net financial liabilities by £78 billion, or 2.8% of GDP. The creditors said the terms of the share could change in talks with the government.\n\nThe European Central Bank endorsed Pablo Hernández de Cos to succeed Christine Lagarde when she leaves in early February. The head of the Bank for International Settlements has signaled continuity with Lagarde, telling European lawmakers he would act when needed to defend price stability and the transmission of policy across the currency union. European leaders are expected to give final approval on Wednesday. Germany’s Markus Brunnermeier and France’s Laurence Boone are also set to join the six-member Executive Board next year.\n\nEuropean ETF flows also offered a limited guide to demand for euro debt. LSEG Lipper estimated that equities drew €47 billion of the €54.8 billion that flowed into European ETFs in November. Of the €6.5 billion in net inflows to bond ETFs, dollar bond categories accounted for €3.5 billion, more than half the total, against €1.9 billion for euro bond categories.\n\nThe rally in nominal government bonds came with relatively subdued pricing for longer-term inflation. On Monday the euro-area five-year inflation swap starting five years forward was around 2.06%, against about 2.30% for its U.S. equivalent. Amundi fixed-income chief Amaury d’Orsay said those levels could understate the persistence of inflation from aging populations, the energy transition and deglobalization even if near-term price pressures fade. He saw more value in protection extending further out, citing 10- to 15-year U.S. inflation-linked debt and European linkers.\n\n## Tankan Strengthens Japan’s Hike Case as Other Asian Rate Paths Diverge\n\nThe Bank of Japan’s Tankan survey put large manufacturers’ confidence at its highest since 1991. The index rose to 27 in December from 24 in September, beating economists’ forecasts, while sentiment among large service-sector firms also improved, led by logistics. Corporate financial positions held steady at 11 on the survey’s index, though the gauge of commercial-paper issuance conditions fell to zero from 4. Firms still expect inflation of 2.5% five years from now. The combination of stronger activity and broadly accommodative financing conditions reinforced expectations of a hike to 1.5% on Friday, leaving the pace of further moves as the larger question.\n\nManufacturers of all sizes expected conditions to soften next quarter. Large firms put the index at 23, while medium-sized manufacturers projected a decline to 18 from 25 and small firms to 13 from 18. The outlook puts the durability of orders in focus as the BOJ weighs the pace of tightening beyond Friday.\n\nThe yen nevertheless weakened 0.2% to 161.77 per dollar in Bloomberg’s market wrap, keeping imported costs in view as parliament approved a cut in the tax on food and drinks from 8% to 1% for two years from April. Prime Minister Sanae Takaichi pledged to keep bond issuance at a level the market could absorb. Finance Minister Satsuki Katayama put the annual cost of the tax cut at ¥4.3 trillion, with gains in other receipts likely to bring the net tax loss to just over ¥2 trillion in fiscal 2027. She said a government spending review had identified at least ¥1 trillion in savings. The full funding plan is due in the budget for the fiscal year starting in April.\n\nNational Australia Bank moved its forecast for the Reserve Bank of Australia’s first cut to May from August and doubled the amount of easing it expects in 2027 to 100 bp. The RBA held at 4.85% last week. NAB chief economist Sally Auld pointed to falling house prices, rising unemployment and weaker confidence as signs that the economy may need relief sooner. She said stickier inflation or a steadier labor market could delay the first cut.\n\nIndia’s November inflation rose to 6.17% from 6.09%, breaching the Reserve Bank of India’s 6% ceiling for a second month. Yet it came in below the 6.30% median forecast, and the 10-year government yield fell 3 bp to 7.20%. Food inflation climbed to 9.04%, while core inflation held at 4.5%, according to Bloomberg Economics. A record November trade deficit added a separate source of potential pressure on the rupee and import prices.\n\nAhead of the release, India’s 1- to 5-year swap curve had already inverted and the 2- to 10-year gap was close to doing so. The shape of the curve was consistent with investors expecting higher rates in the near term after the RBI’s larger-than-expected 50 bp hike this month, followed by some relief further out. Upasna Bhardwaj of Kotak Mahindra Bank still sees scope for another 25–50 bp of tightening, with inflation likely to stay around 6% in coming months. Bloomberg Economics’ Abhishek Gupta expects a February hold, arguing that cheaper commodities and a stronger rupee should help bring price growth down.\n\nThe timing of India’s import commitments matters for that trade gap. The U.S. Trade Representative said the two countries had substantially concluded bilateral trade negotiations. India committed to buying $500 billion of U.S. energy products, aircraft and parts, technology products and coal over five years. The effect on the trade balance will depend on when those purchases are delivered. In a separate joint statement signed on December 14, the U.S. and Vietnam said their negotiations were substantially complete. Both governments still have to complete domestic procedures before the agreement can be signed and take effect.\n\nPakistan held its policy rate at 12% after raising it by 150 bp this year. Inflation has been above the central bank’s 5%–7% target range since March, but officials judged the current rate sufficient to bring it back over the medium term. They expect growth of around 4% in the fiscal year ending in June. The pause comes after Pakistan raised $471 million in its first international rupee-denominated bond earlier this month and the IMF approved a $1.2 billion disbursement on December 11.\n\nGovernment borrowing already accounts for a growing share of financing in China. The People’s Bank of China put outstanding government bonds at 107.71 trillion yuan at the end of November, up 14.3% from a year earlier, against 7.0% growth in the stock of aggregate financing. Government bonds gained 1.5 percentage points of the total to 22.9%. Yuan loans to the real economy grew 4.5%, but their share fell 1.4 percentage points to 59.4%.\n\nChina said it would expand government spending next year to offset a fiscal drag on domestic demand. Bloomberg reported that Beijing also plans to move collection of taxes on selected goods, including cars and motorcycles, to the point of sale and ease some restrictions on foreign financing.\n\n## A Firmer Dollar Tests Frontier Local Debt\n\nThe U.S. Dollar Index rose 0.38% to 105.91 as Treasuries rallied. Bloomberg’s separate dollar gauge had just logged seven consecutive weekly gains, with expectations of further Fed tightening supporting the currency. Most emerging-market currencies weakened against the dollar even as the MSCI emerging-market currency index was little changed. The South African rand and Chilean peso were among the laggards, also weighed down by lower copper prices.\n\nAmundi and William Blair see room for further gains in selected African local bonds after Zambia returned 28% and Nigeria 20% so far this year, against 4% for a broader emerging-market local-currency bond index, according to Bloomberg. Both markets have given back some gains since November as copper and oil prices retreated. William Blair’s Yvette Babb sees high inflation-adjusted yields and scope for further easing in Egypt, and points to improving external buffers in Nigeria. A stronger dollar can erode those local returns for foreign investors even when the bonds themselves rally.\n\nBank of America has switched from Nigerian open-market operation bills to longer-dated debt and holds a position in 5-year local bonds. It expects the central bank could cut by as much as 100 bp over its first two meetings after the January 16 election. The bank’s Tatonga Rusike sees Nigeria’s reforms continuing after the vote and forecasts the naira strengthening toward 1,300 per dollar in 2027 from around 1,400.\n\n## Forward Market Significance\n\nTuesday’s November producer-price report, due at 8:30 a.m. New York time, will show whether the easing in headline consumer prices extended upstream. Trading Economics puts consensus at a 0.2% monthly fall in headline PPI after a 0.3% rise. Core PPI is expected to rise 0.2% after 0.3%, while annual core inflation is expected to edge up to 5.1% from 5%. A softer headline alongside a firmer annual core reading would keep attention on the breadth of price pressure. Fed Governor Michelle Bowman and New York Fed President John Williams are scheduled to speak Tuesday, giving investors a chance to compare their assessments with Musalem’s case for more tightening through the spring.\n\nWednesday’s retail sales control group and industrial production will test whether demand and output are holding up as bank shares signal unease about growth. Consensus is for a 0.4% rise in the November control group after 0.6%, and a 0.1% rise in industrial production after a 0.4% decline. Thursday’s reserve balances will offer the first scheduled reading after the New York Fed’s new bill-purchase period began, with balances previously at $3.043 trillion.\n\nBritish households face high mortgage costs going into Thursday’s Bank of England decision. Rightmove said average asking prices for newly listed homes fell 2.9% in December to £353,791. The average two-year fixed mortgage rate eased to 5.45% from 5.51% a month earlier. Even so, payments on a home at the national average asking price with a 10% deposit absorbed about 39% of average earnings, up from 35% at the start of the year.\n\nBritain’s jobs and inflation releases come before the vote. On December 16 the Office for National Statistics plans to publish seasonally adjusted consumer price estimates alongside the headline figures for the first time, giving investors a clearer view of monthly price momentum. Bloomberg reported Monday that traders put the chance of a quarter-point increase at around 80%. A close vote would sharpen the focus on what Governor Andrew Bailey and his colleagues need to see before moving again, given early evidence of softer wage plans and limited signs of energy costs feeding into wider prices. The ECB is also widely expected to raise rates by a quarter point on Thursday. Its assessment of inflation beyond the immediate energy shock will matter for expectations of another increase in 2027.\n\nJapan’s November CPI is due Friday before the BOJ decision. With a move to 1.5% largely priced in, the question is how readily the board would follow it with another increase now that the Tankan shows confidence strengthening through this year’s tightening. Australia’s labor report on Thursday tests a different premise: whether rising unemployment, already at 4.9%, is weakening demand enough to bring rate cuts forward.\n\nMicron’s earnings on Thursday will give a separate view of memory demand after Oracle’s cloud-sales beat. For creditors weighing the financing costs of new data centers, the distinction is between demand for capacity that has already been delivered and the revenue that new borrowing is being used to build.",
+    "english_markdown": "## Short Treasuries Lead Gains as Firm Producer Prices Keep Fed Hikes in Play\n\nThe 10-year Treasury yield was near 4.86% before the U.S. data, with stock futures higher after Oracle’s earnings. That early equity bid gave way to losses across all 11 sectors of the S&P 500 as investors weighed persistent inflation and the cost of financing the AI build-out. The 10-year yield finished 1.0 bp lower at 4.83%, but the gains in Treasuries faded with maturity. The 2-year yield fell 3.4 bp to 4.68%, while the 30-year rose 0.6 bp to 5.23%. The 2- to 10-year spread widened 2.4 bp to 15.7 bp, reversing only part of its 13.7 bp narrowing over the past month.\n\nThe 10-year yield fell because investors priced in less inflation compensation, even as the real yield rose. The 10-year breakeven declined 2.1 bp to 2.07%, outweighing a 1.1 bp rise in the inflation-adjusted yield to 2.76%. Oil reinforced the distinction between easing energy costs and persistent pressure elsewhere. WTI futures fell 1.81% to $76.12 a barrel, down 7.50% over the week, and Brent fell 1.77% to $83.28. Bloomberg reported signs that crude was continuing to flow through the Strait of Hormuz despite disruptions there.\n\nThe November producer-price report showed how far cheaper fuel can pull down the headline without delivering much relief elsewhere. Final-demand prices fell 0.1% on the month after a 0.1% rise in October, a smaller decline than the 0.2% forecast. Gasoline fell 15.6%, accounting for more than four-fifths of the decline in goods prices. Services rose 0.5% after falling 0.2%, with a jump in fuel retailers’ margins accounting for more than 40% of the increase. Excluding food, energy and trade services, prices rose 0.4% for a second month, lifting the annual rate to 4.9% from 4.8%.\n\nThe separate measure excluding food and energy also rose 0.4%, twice the consensus estimate, after October’s reading was revised down to flat. Its annual rate eased to 4.9%, below the 5.1% forecast. Transportation and warehousing prices rose 0.9% on the month and 17.5% over the year. Electronic components and accessories jumped 12.3% in November, and computer equipment rose 6.3%. The categories that feed into the Fed’s preferred PCE measure were mixed: legal services rose 1.6%, domestic airfares were flat and hospital prices posted moderate gains. Several economists raised their November core PCE estimates after the release, with most of those cited by Bloomberg projecting a fourth straight 0.3% monthly rise.\n\nThe New York Fed’s December Empire State Manufacturing Survey gave policymakers a separate reason to watch business pricing. Its general conditions index rose to 15.9 from 7.8, beating the 9.5 consensus as orders and shipments improved. The employment index reached a survey record of 25.0, while prices paid climbed 12 points to 58.0 and prices received rose eight points to 35.5, the highest since June 2022. The strength was regional: ADP’s separate weekly employment-change reading for Nov. 29 fell to 1,250 from 9,000 in the preceding reading.\n\nNew York Fed President John Williams said Tuesday afternoon that further tightening would likely be appropriate next year, with the pace determined by incoming data. He expects the inflationary effects of tariffs and energy prices eventually to fade, but sees persistent pressure where AI demand is outrunning supply. Higher rates, in his view, can also limit the spread of supply shocks into other prices. Futures on Tuesday put the chance of a 25 bp increase at the late-January meeting at about 80%, according to Bloomberg, with better-than-even odds of another increase in March.\n\nTreasury options showed demand for protection against a different outcome. Tuesday’s open-interest figures showed that two trades targeting a 10-year yield below 4.70% represented new positions, according to Bloomberg. They included a $16 million trade placed Monday that expires the Friday before the Jan. 27 Fed decision, and another expiring at year-end. The broader buying has been concentrated in January through March expiries, and the premium for calls over puts on the 10-year note reached its widest since November. Citi strategist David Bieber said the move below 5% had already left positioning heavily skewed toward gains in Treasuries and short-term rates. The options trades show how investors are hedging the growth risk of higher rates while futures still price further tightening.\n\nOctober’s capital-flow figures, released at 4 p.m. New York time, showed a sharp swing in cross-border demand. Net long-term Treasury International Capital flows went from a $160.1 billion inflow to a $13.7 billion outflow, against expectations for a $164 billion inflow. The foreign bond investment reading turned negative at $22.8 billion after a positive $80.8 billion reading, while overall net capital flows remained positive at $19.1 billion.\n\n## AI Borrowing Draws Scrutiny as Oracle’s Rally Fails to Lift the Market\n\nU.S. high-yield and hard-currency emerging-market spreads widened modestly. The LQD investment-grade bond fund returned 0.07%, while the HYG high-yield fund lost 0.04%, both on a distribution-adjusted basis. Equities showed a much larger move: the S&P 500 fell 1.30% and the Nasdaq 100 lost 0.86%, even as Oracle gained about 10%. JPMorgan strategists cut their end-2027 S&P 500 target to 7,700 from 8,200, citing tighter financial conditions and risks to AI investment.\n\nThe financing question extended beyond Oracle. Bloomberg reported that Nvidia was giving Amazon up to a year and Meta 90 days to pay for AI chips, according to the Financial Times. The terms reduce customers’ upfront cash needs by extending the time Nvidia waits for payment. Cloudflare, meanwhile, said it had signed a seven-year computing-infrastructure contract worth more than $8.6 billion with a U.S.-based AI company. Goldman Sachs research showed how investors’ response to new spending has changed: hyperscalers were generally rewarded for raising capital-spending plans in 2024 and 2025, but their shares tended to fall on such announcements this year, and the companies have scaled back their plans somewhat.\n\nThe volume already raised helps explain why that shift matters for bond desks. Bloomberg reported that a handful of technology companies including Anthropic, SpaceX and Alphabet accounted for more than 40% of the equity supply in one estimate of the U.S. issuance surge, while borrowing more than $340 billion this year. The Anthropocene Fixed Income Institute found that Morgan Stanley and Goldman Sachs each earned more in fees on data-center debt transactions than on fossil-fuel and green deals combined in the 12 months through November. They took in $195 million and $183 million, respectively, together accounting for more than 40% of data-center fees tracked by the institute.\n\nBank of Canada Governor Tiff Macklem focused on obligations that sit outside conventional debt measures. Among the largest technology companies, off-balance-sheet commitments have grown more than tenfold to nearly three times on-balance-sheet debt, he said, citing arrangements that include contracts for data centers yet to be built. Some large companies are also financing customers and suppliers within the same industry. He described Canadian banks’ direct exposure as modest but growing, with additional links through lending to nonbanks that may themselves finance AI projects. In his stress scenario, a technology selloff makes lenders more cautious, projects lose financing and the resulting spending cuts weaken revenues elsewhere in the supply chain.\n\n## Brightspeed Files for Chapter 11 as Refinancing Strains Reach Lenders\n\nBroad high-yield spreads moved only modestly, but Brightspeed’s bankruptcy put roughly $10 billion of debt into a court-supervised restructuring. Holders of 83% of its most senior secured debt agreed to backstop $2.5 billion in debtor-in-possession financing, which would help the broadband company continue its fiber rollout while it seeks a buyer. Apollo Global Management stands to lose more than $3 billion and will cede control, Bloomberg reported. Apollo announced the $7.5 billion purchase of the business from Lumen Technologies in 2021.\n\nBrightspeed had already cut borrowings by $1.1 billion and raised $3.7 billion of new capital in a 2024 debt exchange. That deal created several tiers of secured debt, with Apollo holding about $400 million in a lower-priority tier, according to people familiar with the exchange. The company still faced rising build-out costs and competition from fixed wireless, other fiber networks and Starlink. Banks that had committed to the original acquisition financing struggled to sell about $3.9 billion of debt as yields rose.\n\nEuropean fiber lenders face a related problem earlier in the restructuring process: loan terms can make it hard to exit even after a buyer emerges. CityFibre has a right of first refusal on debt its lenders seek to sell, people familiar with the terms told Bloomberg. It is seeking a second restructuring, asking banks to write down part of a £2 billion loan and provide funding for acquisitions. Some other fiber loan documents restrict both outright transfers to certain investment managers and arrangements that pass on the economic risk without changing the lender of record. Strategic Value Partners secured permission this year to acquire about €350 million of exposure to Germany’s Deutsche Glasfaser after agreeing to back the owners’ proposal and contribute new financing.\n\nIn English water, regulators increased permitted investment just as one utility stepped back from the bond market. Ofwat approved £3.1 billion in additional spending through the end of the decade, against £4.3 billion requested by 13 companies. South East Water received approval for £32.3 million of additional spending without a corresponding increase in next year’s bills. It had postponed its £250 million bond sale on Monday even after offering a yield around 11%. Ofwat also required South East Water, Southern Water, Thames Water and Welsh Water to draw up plans to improve delivery of their existing commitments, with progress reviewed every six months.\n\nMoody’s cut Icahn Enterprises by two notches and assigned a negative outlook, citing the company’s dependence on its chairman and controlling shareholder as well as uncertainty about liquidity. The company has $1.4 billion of bonds due in May and $2.4 billion of debt due in 2029. Its dollar-denominated 10% bonds due in 2029 were quoted at a record low of 54.3 cents on the dollar, and holders of some of its bonds have hired advisers, according to Bloomberg.\n\nThe approaching maturity schedule gives distressed-debt funds a larger pool to examine. About $100 billion of debt in Bloomberg’s U.S. corporate high-yield index due from 2027 through 2031 trades at levels associated with distress. Preqin estimated that distressed funds held $68.9 billion in deployable capital in September, with 117 vehicles seeking about $51 billion as of Nov. 30. Fitch projects North American leveraged-loan defaults of 5.5%–6.0% in 2027, up about a percentage point, and bond defaults of 3.0%–3.5%, up about half a point. It also expects more repeat exchanges and restructurings as borrowers seek time outside court.\n\n## CLO Managers Turn to Private Loans as Borrower Coverage Falls\n\nA shortage of buyout loans is changing what gets packaged into collateralized loan obligations. Barclays put average excess returns on U.S. CLOs at 1.4%, down from just under 15% in 2023, in a Dec. 14 report. Blackstone and Sona Asset Management have brought European deals that combine private credit with other loans. Their average asset spreads were just under 4% and 4.4%, respectively, according to KBRA, against around 3.5% for standard European CLOs in Bloomberg data. Their funding costs were broadly comparable with those of conventional deals, allowing more of the higher asset spread to flow through.\n\nManagers are also changing the bonds they sell. Bloomberg counted 23 European CLOs with split BBB-rated tranches in the fourth quarter, nearly triple the number a year earlier, as arrangers sought a broader investment-grade buyer base. Deutsche Bank linked the splitting of some single-A tranches to changes in U.S. insurance rules. Apollo has issued about $40 billion of its separate Multi-Asset Portfolio Securities, designed for insurers, and plans another $30 billion or more next year. Its insurer Athene has been shifting holdings from CLOs into the new securities as CLO spreads have compressed.\n\nThe Fed’s turn matters to direct lenders for a different reason. ZCG’s Jeddy Lee said interest coverage on the 2024–25 loan vintage had fallen below 2 times, even though reported credit data had yet to show major stress in those loans. Much of that lending, he said, was underwritten on the assumption that rates would keep falling. With years still to run before maturity, he expects pressure to surface first in weaker coverage, covenant resets and elections to add unpaid interest to principal. Amendments, extensions and sponsor support can buy borrowers time; they need not produce an immediate refinancing or default.\n\n## Chile Surprises With a Hike as Europe Weighs the Pace of Tightening\n\nChile raised its policy rate to 4.75% late Tuesday, its first increase since 2022. Eighteen of 22 economists surveyed by Bloomberg had expected a hold at 4.50%. Four board members supported the quarter-point move; the fifth wanted a half-point increase. The central bank said the policy path may have to be higher than previously forecast after peso depreciation raised import costs and annual inflation reached 4.8% in November. It expects inflation to hover around 5% in coming months and return to 3% in mid-2028. The peso had closed at 1,019 per dollar before the decision. Wells Fargo strategist Alvaro Vivanco expected the curve to price about 50 bp of further hikes, while Pantheon Macroeconomics’ Andrés Abadía saw scope for a January increase but questioned how much more the economy could absorb with unemployment at 10%.\n\nHungary held at 5.50% for a fourth month, but the case for a cut lost ground. The vote was unanimous after three of 10 members backed a reduction in November, and Governor Mihaly Varga said the council considered no alternative this time. The central bank raised its 2027 inflation forecast to 3.6% from 3.1% and sees inflation returning to its 2.5% target from the second half of 2028. The forint pared some losses after Varga’s remarks.\n\nBrazil’s central bank minutes showed a different balance. The board judged that growth was slowing faster than expected, yet agreed it would have to keep policy restrictive longer because inflation expectations had deteriorated. The Selic was left at 13.75% at last week’s meeting. The bank raised its inflation forecast for Q2 2028, its policy horizon, to 3.6%, against a 3% target. Santander Brasil’s Marco Antonio Caruso pointed to an unchanged 3.4% projection for market-set prices at that horizon as evidence weaker demand was offsetting some of the pressure from currency depreciation. He still expects cuts to resume in June.\n\nSouth African forward-rate agreements trimmed the implied probability of a quarter-point hike on Jan. 28 to 68% from 72% earlier Tuesday. Annual inflation rose as expected to 5.4% from 5.2%, and core inflation beat forecasts at 4.3%. But the Bureau for Economic Research’s two-year inflation expectation eased to 3.8% from 3.9%, even as respondents lifted their 2027 estimate to 4.3% from 4.1%. Separate Reserve Bank research found that high government debt magnifies the decline in private investment when monetary policy is restrictive, by raising capital costs and tightening access to credit. Morocco’s central bank held at 2.25% for a seventh quarter as it assessed the impact of planned wage increases and measures to lower staple food prices.\n\nIn developed markets, Germany’s 10-year yield rose about 1 bp to 3.11%, while Britain’s fell about 2 bp to 4.97%, according to Bloomberg. UK unemployment unexpectedly rose and wage growth slowed ahead of Thursday’s Bank of England decision. In the euro area, 447 European Parliament members voted to back Pablo Hernández de Cos as the next ECB president. The vote is nonbinding and European leaders are expected to give final approval Wednesday, ahead of a Feb. 8 handover. BNP Paribas Fortis economist Luca Pennarola sees little incentive for outgoing President Christine Lagarde to steer expectations for March, the next meeting with new forecasts. Economists surveyed by Bloomberg expect a March hike; its Tuesday account put market odds at about 65%.\n\n## High Local Yields Draw Buyers as Asian Borrowers Face Refinancing Tests\n\nIndonesia’s 10-year government yield rose 7 bp on Monday to 8.14%, the highest since April 2020 and more than 200 bp above its level at the start of the year. Yet overseas investors have bought nearly $4 billion of Indonesian bonds on net this year, almost two-thirds of it this quarter, Bloomberg reported. Aberdeen and Robeco see value emerging at those yields. Mirae Asset Sekuritas Indonesia’s Jessica Tasijawa sees scope for the 10-year to reach 8.75% in the second half of 2027 if the rupiah weakens further and the central bank has to keep tightening. The currency has lost almost 10% this year, helping turn Indonesian bonds into a loss of nearly 13% for dollar-based investors.\n\nBlackRock’s Pablo Goldberg sees room for a broader recovery in emerging-market bonds in 2027 as the drag from U.S. rates and the dollar fades, pointing to stronger reserves, external balances and budget positions in several countries. Bloomberg indexes show hard-currency EM debt down 1.9% this year, while local-currency debt has returned 4.1%. Goldberg expects the external pressure to persist into early 2027 and expects more January issuance from borrowers that held back this year. In Egypt, the IMF said it sees no current external funding gap and is not discussing a successor arrangement after the end of the country’s $8 billion program. The Fund urged Egypt to keep policy tight enough to bring down inflation, which rose to 14.3% in November. Zambia separately secured IMF approval for a $1.43 billion program after pledging to rein in its deficit.\n\nIn South Korea, foreign investors sold a net 2.8 trillion won of Kospi shares and the won fell as much as 1.5% against the dollar. The Kospi closed down 2.4%, off its session low, but a gauge of banks lost almost 7%. NH Investment & Securities said the average gap between lending and deposit rates at the five biggest banks had fallen below 100 bp for the first time since disclosures began in 2022. Its trader Joe Cho said the domestic yield curve had inverted for the first time in 27 months, adding to pressure on bank shares.\n\nIn China, roughly 1,000 investors joined a call last week with Science City Guangzhou Investment Group after the state-owned developer denied speculation that it was seeking bank loan extensions. The company said in a Dec. 9 filing that it had made all bank principal and interest payments on time. Executives told investors it still had access to financing and government funding, according to people on the call, but said industrial park rents were falling short of interest on the associated loans. One attendee cited roughly 9 billion yuan in new credit lines secured this year and talks with banks about refinancing offshore bonds due next year.\n\nThe concern over government support after signs of strain at Zhuhai Huafa has reached other Guangdong issuers. A Knowledge City Guangzhou dollar bond has fallen to about 85 cents on the dollar since late October. Guangdong state-owned borrowers had about 1.5 trillion yuan in onshore bonds outstanding as of Dec. 14, and their bonds yield nearly 4% on average, against an average coupon of 2.3% at issuance, Bloomberg reported. Guangdong-linked local government financing vehicles sold only 2.8 billion yuan of onshore bonds in November, about a tenth of their sales a year earlier. The squeeze comes as Beijing’s campaign against hidden local debt increasingly exposes officials to disciplinary action over investment and financing decisions. A broad measure of fiscal spending fell 3.5% in the first three quarters, according to Bloomberg’s calculations, and November industrial output growth slowed to 4.6% year over year, below all but one forecast in its survey.\n\nIn the Philippines, Vista Land & Lifescapes’ $450 million of dollar bonds due in 2029 fell a record 15 cents to 37.2 cents on the dollar as the developer faced Tuesday’s grace-period deadline on a separate 3.17 billion-peso retail bond. Vista Land had said it aimed to make the payment with shareholder funds. Its $420 million in dollar bonds due in July 2027 were little changed at 66.5 cents on the dollar. Another 9.1 billion pesos of notes come due Dec. 29.\n\n## Forward Market Significance\n\nThe U.S. retail sales control group is due Wednesday at 8:30 a.m. New York time. The consensus is for a 0.4% November increase after 0.6%, while industrial production, due at 9:15 a.m., is expected to rise 0.1% after falling 0.4%. The releases will give bond traders a national reading on demand and output after the stronger New York factory survey. Fed Governor Michelle Bowman is scheduled to speak at 9 a.m. The Dec. 23 core PCE release will show how much of the upstream price pressure is reaching the inflation measure the Fed targets.\n\nBank Indonesia’s Wednesday decision is finely balanced: economists are evenly split between a hold at 6% and a quarter-point hike. The decision will test whether higher borrowing costs can stabilize the rupiah without eroding the appeal of local debt. Sweden’s Riksbank is widely expected to hold at 2% the same day. Its projected path will show how much weight officials put on the weaker krona and higher fuel prices against November core inflation of just 0.2%. Chile’s updated forecasts, also due Wednesday, will give markets a fuller account of how officials expect inflation to return to target while activity is contracting.\n\nInvestors expect hikes from the ECB and Bank of England on Thursday and the Bank of Japan on Friday. For gilts, the vote and guidance will show whether softer employment and wage data are changing the appetite for further increases. In Japan, a move to 1.50% is largely priced in. The vote and Governor Kazuo Ueda’s assessment of financing conditions will give the market a better indication of whether the BOJ can maintain its recent pace of roughly one move every three months.\n\nThe U.S.–China tariff truce still expires Jan. 10. U.S. Trade Representative Jamieson Greer said at the G20 he expects a renewal before then but prefers shorter extensions thereafter. The duration matters for companies setting prices and ordering inventory while the Fed monitors whether tariffs are feeding into broader inflation.",
     "section_summaries": [
       {
         "market_read": "",
         "next_check": "",
         "section_id": "section-01",
-        "section_title": "Treasuries Rally as Stocks Shed Their Early Gains",
-        "summary": "Treasuries rallied as U.S. stocks gave up their early gains and bank shares joined the tech selloff. The 5-year yield led the decline, falling 5.54 bp. Both the real yield and inflation compensation pulled the 10-year yield lower, unlike Friday, when the real yield rose. The 2- to 10-year spread barely moved on the day but has narrowed 16.05 bp over the past month. Options trades targeted a 4.70% 10-year yield by year-end or late January, while Fed official Alberto Musalem still saw room for more hikes if the economy stays strong."
+        "section_title": "Short Treasuries Lead Gains as Firm Producer Prices Keep Fed Hikes in Play",
+        "summary": "The 2-year Treasury yield fell 3.4 bp as the 30-year rose 0.6 bp. The 10-year yield fell 1.0 bp as lower inflation compensation outweighed a rise in the real yield. Gasoline pulled headline producer prices down, but services prices rose 0.5% and New York manufacturers reported faster increases in both costs and selling prices. Futures put January hike odds near 80%, while new Treasury options positions targeted a 10-year yield below 4.70%."
       },
       {
         "market_read": "",
         "next_check": "",
         "section_id": "section-02",
-        "section_title": "Bill Yields Rise as Regulators Seek a Clearer View of Bond Leverage",
-        "summary": "The 3- and 6-month Treasury bill auctions cleared at higher yields than their previous sales as the New York Fed resumed bill purchases to support money-market functioning. Separately, the Financial Stability Board proposed six measures of nonbank risk in sovereign debt. Its consultation asks how to track crowded trades and collateral discounts as cross-border repo can leave regulators with an incomplete view of leverage."
+        "section_title": "AI Borrowing Draws Scrutiny as Oracle’s Rally Fails to Lift the Market",
+        "summary": "Oracle gained about 10%, but the S&P 500 fell 1.30% and U.S. high-yield and hard-currency emerging-market spreads widened modestly. Nvidia’s reported payment terms give Amazon up to a year and Meta 90 days to pay for AI chips. Bank of Canada Governor Tiff Macklem said off-balance-sheet commitments at the largest technology companies had grown to nearly 3 times their on-balance-sheet debt, including contracts for data centers yet to be built."
       },
       {
         "market_read": "",
         "next_check": "",
         "section_id": "section-03",
-        "section_title": "Oracle’s Credit Rally Meets an Expensive Test for New AI Debt",
-        "summary": "U.S. investment-grade, U.S. high-yield and hard-currency emerging-market spreads widened modestly. After the equity close, Oracle’s default protection became cheaper as cloud infrastructure sales more than doubled and beat forecasts. Financing new capacity carried a steeper price: TeraWulf’s proposed $5.25 billion sale was discussed at about 11%, with Anthropic covering interest costs above about 8.6%."
+        "section_title": "Brightspeed Files for Chapter 11 as Refinancing Strains Reach Lenders",
+        "summary": "Brightspeed put roughly $10 billion of debt into Chapter 11 after a 2024 debt exchange failed to keep it out of court. Senior lenders agreed to backstop $2.5 billion in bankruptcy financing so it can keep building fiber while it seeks a buyer. In Europe, CityFibre is seeking a second restructuring and has the right to buy debt before lenders can sell it to another buyer. South East Water postponed a £250 million bond sale even after offering a yield near 11%."
       },
       {
         "market_read": "",
         "next_check": "",
         "section_id": "section-04",
-        "section_title": "Asset Sales Raise Cash as Vista Land and Telesat Seek Time",
-        "summary": "BP agreed to sell its UK North Sea operations for up to $3.6 billion, and Engie’s sale of a French gas-storage stake will cut net financial debt by €1.3 billion. Vista Land faces a Tuesday deadline to make a 3.17 billion-peso bond payment within its grace period. Telesat’s legacy satellite lenders agreed to hold off on enforcement through January 18, while Ottawa has yet to decide on further funding."
+        "section_title": "CLO Managers Turn to Private Loans as Borrower Coverage Falls",
+        "summary": "A shortage of buyout loans is changing what CLO managers buy as average excess returns on U.S. CLOs have fallen to 1.4% from just under 15% in 2023. European deals from Blackstone and Sona mix private credit with other loans and earn wider asset spreads than conventional deals at broadly comparable funding costs. In direct lending, ZCG says interest coverage on loans made in 2024–25 has fallen below 2 times, with pressure likely to show up in covenant resets and deferred interest before maturities come due."
       },
       {
         "market_read": "",
         "next_check": "",
         "section_id": "section-05",
-        "section_title": "Belgian Debt Breaks With Bunds as Budgets Drive Sovereign Pricing",
-        "summary": "German and British government bonds rallied, but Belgium’s 10-year borrowing premium over Germany widened 5 bp to 94 bp after budget talks broke down and Prime Minister Bart De Wever resigned. In Britain, the proposed Thames Water rescue would require no government funding under the creditors’ plan, but the oversight rights attached to a golden share could count as public control."
+        "section_title": "Chile Surprises With a Hike as Europe Weighs the Pace of Tightening",
+        "summary": "Chile raised its policy rate to 4.75% when most economists expected a hold, after peso weakness raised import costs and inflation reached 4.8%. Hungary held unanimously after some members backed a cut in November, while Brazil’s central bank said it would keep policy restrictive longer even as growth slowed faster than expected. In Europe, softer UK labor data preceded the Bank of England decision, while markets put the odds of a March ECB hike near 65%."
       },
       {
         "market_read": "",
         "next_check": "",
         "section_id": "section-06",
-        "section_title": "Tankan Strengthens Japan’s Hike Case as Other Asian Rate Paths Diverge",
-        "summary": "Japan’s large manufacturers reported their strongest confidence since 1991, reinforcing expectations that the Bank of Japan will raise rates to 1.5% on Friday. In Australia, National Australia Bank brought forward its forecast for the first rate cut to May as unemployment rose and confidence weakened. India’s 10-year yield fell as inflation came in below forecasts, even though it exceeded the central bank’s 6% ceiling for a second month."
+        "section_title": "High Local Yields Draw Buyers as Asian Borrowers Face Refinancing Tests",
+        "summary": "Indonesia’s 10-year yield reached 8.14%, and overseas investors have bought nearly $4 billion of its bonds this year even as rupiah weakness left dollar-based investors with losses. In Guangdong, Science City Guangzhou denied seeking bank loan extensions, but executives told investors industrial park rents were falling short of interest costs. Philippine developer Vista Land’s dollar bonds due in 2029 fell to 37.2 cents on the dollar as the grace period on a separate peso bond was set to expire."
       },
       {
         "market_read": "",
         "next_check": "",
         "section_id": "section-07",
-        "section_title": "A Firmer Dollar Tests Frontier Local Debt",
-        "summary": "The dollar strengthened as most emerging-market currencies weakened. Zambian and Nigerian local bonds still posted year-to-date returns of 28% and 20%, respectively, against 4% for a broader emerging-market index, but both have given back some gains since November. Bank of America moved from Nigerian bills into longer-dated local debt and sees scope for up to 100 bp of cuts over the central bank’s first two meetings after the January 16 election."
-      },
-      {
-        "market_read": "",
-        "next_check": "",
-        "section_id": "section-08",
         "section_title": "Forward Market Significance",
-        "summary": "Tuesday’s U.S. producer prices and Fed speakers will test the case for further tightening, while Wednesday’s retail sales and industrial production will show how demand and output are holding up. The Bank of England and ECB are expected to raise rates Thursday. In Japan, Friday’s inflation report and policy decision will help determine how soon the BOJ might move again after an expected hike to 1.5%."
+        "summary": "Wednesday’s U.S. retail sales and industrial production reports will give a national reading on demand and output after the strong New York factory survey. The Dec. 23 core PCE release will show how much producer-price pressure is reaching the Fed’s preferred measure. Economists are evenly split on a Bank Indonesia hike, while markets expect hikes from the ECB, Bank of England and Bank of Japan later in the week. The U.S.–China tariff truce expires Jan. 10 unless renewed."
       }
     ]
   },
   "macro_calendar": {
-    "released": [],
-    "timezone": "America/New_York",
-    "upcoming": [
+    "released": [
       {
+        "actual": "1.25K",
         "category": "Labor",
         "date": "2026-12-15",
         "event_key": "adp_weekly",
-        "id": "macro-upcoming-aac362518f7f",
+        "id": "macro-released-7853c83b93ec",
+        "period": "Nov 29",
         "previous": "9.0K",
         "time": "08:15 ET",
         "title": "ADP Employment Change Weekly"
       },
       {
+        "actual": "-0.1%",
         "category": "Inflation",
         "consensus": "-0.2%",
         "date": "2026-12-15",
         "event_key": "ppi_mom",
-        "id": "macro-upcoming-f602fd5be1d8",
+        "id": "macro-released-f602fd5be1d8",
         "period": "Nov",
-        "previous": "0.3%",
+        "previous": "0.1%",
         "time": "08:30 ET",
         "title": "PPI MoM"
       },
       {
+        "actual": "5.7%",
+        "category": "Inflation",
+        "consensus": "5.9%",
+        "date": "2026-12-15",
+        "event_key": "ppi_yoy",
+        "id": "macro-released-c94c9b08dc64",
+        "period": "Nov",
+        "previous": "6.3%",
+        "time": "08:30 ET",
+        "title": "PPI YoY"
+      },
+      {
+        "actual": "159.731",
+        "category": "Inflation",
+        "date": "2026-12-15",
+        "event_key": "ppi",
+        "id": "macro-released-d6702e8824af",
+        "period": "Nov",
+        "previous": "160.254",
+        "time": "08:30 ET",
+        "title": "PPI"
+      },
+      {
+        "actual": "0.4%",
         "category": "Inflation",
         "consensus": "0.2%",
         "date": "2026-12-15",
         "event_key": "core_ppi_mom",
-        "id": "macro-upcoming-ac9afa42a55d",
+        "id": "macro-released-ac9afa42a55d",
         "period": "Nov",
-        "previous": "0.3%",
+        "previous": "0.0%",
         "time": "08:30 ET",
         "title": "Core PPI MoM"
       },
       {
+        "actual": "4.9%",
+        "category": "Inflation",
+        "consensus": "5.1%",
+        "date": "2026-12-15",
+        "event_key": "core_ppi_yoy",
+        "id": "macro-released-28444176273d",
+        "period": "Nov",
+        "previous": "5.0%",
+        "time": "08:30 ET",
+        "title": "Core PPI YoY"
+      },
+      {
+        "actual": "4.9%",
+        "category": "Inflation",
+        "date": "2026-12-15",
+        "event_key": "ppi_yoy",
+        "id": "macro-released-0bc19c962131",
+        "period": "Nov",
+        "previous": "4.8%",
+        "time": "08:30 ET",
+        "title": "PPI Ex Food, Energy and Trade YoY"
+      },
+      {
+        "actual": "0.4%",
         "category": "Inflation",
         "date": "2026-12-15",
         "event_key": "ppi_mom",
-        "id": "macro-upcoming-d16df7b14cc4",
+        "id": "macro-released-d16df7b14cc4",
         "period": "Nov",
-        "previous": "0.5%",
+        "previous": "0.4%",
         "time": "08:30 ET",
         "title": "PPI Ex Food, Energy and Trade MoM"
-      },
+      }
+    ],
+    "timezone": "America/New_York",
+    "upcoming": [
       {
         "category": "Activity",
         "consensus": "0.4%",
@@ -1248,13 +1293,58 @@
         "title": "Industrial Production MoM"
       },
       {
-        "category": "Supply",
-        "date": "2026-12-22",
-        "event_key": "ust_auction_20y",
-        "id": "macro-upcoming-bb5435fe8b0c",
-        "previous": "5.459%",
-        "time": "13:00 ET",
-        "title": "20-Year Bond Auction"
+        "category": "Inflation",
+        "consensus": "2.5%",
+        "date": "2026-12-23",
+        "event_key": "core_pce_qoq",
+        "id": "macro-upcoming-399a9dbfe683",
+        "period": "Q3",
+        "previous": "3.3%",
+        "time": "08:30 ET",
+        "title": "Core PCE Prices QoQ Final"
+      },
+      {
+        "category": "Inflation",
+        "date": "2026-12-23",
+        "event_key": "core_pce_mom",
+        "id": "macro-upcoming-a3a31516e2c0",
+        "period": "Nov",
+        "previous": "0.3%",
+        "time": "08:30 ET",
+        "title": "Core PCE Price Index MoM"
+      },
+      {
+        "category": "Growth",
+        "consensus": "4.3%",
+        "date": "2026-12-23",
+        "event_key": "gdp_qoq",
+        "id": "macro-upcoming-008643d2f923",
+        "period": "Q3",
+        "previous": "2.2%",
+        "time": "08:30 ET",
+        "title": "GDP Growth Rate QoQ Final"
+      },
+      {
+        "category": "Growth",
+        "consensus": "1.8%",
+        "date": "2026-12-23",
+        "event_key": "gdp_qoq",
+        "id": "macro-upcoming-7cf3b6aae1e5",
+        "period": "Q3",
+        "previous": "6.1%",
+        "time": "08:30 ET",
+        "title": "GDP Price Index QoQ Final"
+      },
+      {
+        "category": "Growth",
+        "consensus": "2.6%",
+        "date": "2026-12-23",
+        "event_key": "gdp_qoq",
+        "id": "macro-upcoming-c0214434ebc3",
+        "period": "Q3",
+        "previous": "2.8%",
+        "time": "08:30 ET",
+        "title": "GDP Sales QoQ Final"
       }
     ]
   },
@@ -1326,48 +1416,48 @@
       "published_date": "2026-12-11"
     },
     "treasury": {
-      "comparison_date": "2026-12-10",
+      "comparison_date": "2026-12-11",
       "comparison_totals": {
-        "par_usd_bn": 1324.0,
-        "trade_count": 516780
+        "par_usd_bn": 1067.7,
+        "trade_count": 444949
       },
-      "observation_date": "2026-12-11",
-      "par_change_pct": -19.358,
+      "observation_date": "2026-12-14",
+      "par_change_pct": -13.4307,
       "segments": [
         {
           "key": "nominal_coupons",
-          "par_change_pct": -12.5,
-          "par_usd_bn": 874.3,
-          "trade_count": 383314
+          "par_change_pct": -19.0438,
+          "par_usd_bn": 707.8,
+          "trade_count": 307225
         },
         {
           "key": "tips",
-          "par_change_pct": -62.963,
-          "par_usd_bn": 21.0,
-          "trade_count": 4666
+          "par_change_pct": 15.7143,
+          "par_usd_bn": 24.3,
+          "trade_count": 4901
         },
         {
           "key": "bills",
-          "par_change_pct": -35.3341,
-          "par_usd_bn": 171.3,
-          "trade_count": 56796
+          "par_change_pct": 10.9165,
+          "par_usd_bn": 190.0,
+          "trade_count": 51177
         },
         {
           "key": "frns",
-          "par_change_pct": -65.625,
-          "par_usd_bn": 1.1,
-          "trade_count": 173
+          "par_change_pct": 100.0,
+          "par_usd_bn": 2.2,
+          "trade_count": 228
         }
       ],
-      "total_par_usd_bn": 1067.7,
-      "total_trade_count": 444949
+      "total_par_usd_bn": 924.3,
+      "total_trade_count": 363531
     }
   },
   "market_session": {
     "calendar": "sifma_us_fixed_income",
     "causal_cutoff_et": "17:00",
     "reason": null,
-    "report_date": "2026-12-14",
+    "report_date": "2026-12-15",
     "schedule_version": "2026-2027 issued 2025-12-17",
     "status": "regular"
   },
@@ -1375,147 +1465,147 @@
   "mode": "full",
   "overall_summary": {
     "bullets": [
-      "UST 2Y 4.7105% (-4.85 bp) | UST 5Y 4.6852% (-5.54 bp)",
-      "UST 10Y 4.8433% (-4.98 bp) | UST 30Y 5.2272% (-4.62 bp)",
-      "10Y TIPS real yield 2.7508% (-2.94 bp) | 10Y breakeven inflation 2.0925% (-2.04 bp)",
-      "UST 2s10s curve 13.28 bp (-0.13 bp) | UST 2s30s curve 51.67 bp (+0.23 bp)"
+      "UST 2Y 4.6767% (-3.38 bp) | UST 5Y 4.6673% (-1.79 bp)",
+      "UST 10Y 4.8333% (-1 bp) | UST 30Y 5.2333% (+0.61 bp)",
+      "10Y TIPS real yield 2.7614% (+1.06 bp) | 10Y breakeven inflation 2.0719% (-2.06 bp)",
+      "UST 2s10s curve 15.66 bp (+2.38 bp) | UST 2s30s curve 55.66 bp (+3.99 bp)"
     ],
-    "headline": "Treasuries rally as U.S. stocks erase their early gains",
-    "session_narrative": "The S&P 500 rose nearly 1% early Monday, then erased its gain by around midday as Treasury yields reached their session lows. Selling spread from technology shares to banks, adding to concerns about growth as investors weighed further Fed tightening. The S&P 500 finished down 1.15%.\n\nThe 5-year Treasury led the rally, with its yield down 5.54 bp to 4.69%. The 10-year fell 4.98 bp to 4.84% as the real yield dropped 2.94 bp and breakeven inflation fell 2.04 bp. The 2- to 10-year spread narrowed just 0.13 bp to 13.28 bp on the day, but has narrowed 16.05 bp over the past month. St. Louis Fed President Alberto Musalem said a few more hikes could be needed if the economy stays strong and the labor market remains balanced. Tuesday’s producer prices and Fed speakers offer the next test of that outlook.\n\nU.S. investment-grade, U.S. high-yield and hard-currency emerging-market spreads widened modestly. After the equity close, Oracle’s default protection became cheaper as cloud infrastructure sales beat forecasts. New AI borrowing still carried a high price: initial discussions put the yield on TeraWulf’s proposed $5.25 billion bond sale at about 11%, with Anthropic agreeing to cover interest costs above about 8.6%.",
-    "summary": "The 10-year Treasury yield fell 4.98 bp to 4.84% as both real yields and inflation compensation declined."
+    "headline": "Short Treasuries Lead Gains as Firm Core Producer Prices Keep Fed Hikes in Play",
+    "session_narrative": "Short Treasuries led gains in New York. The 2-year yield fell 3.4 bp to 4.68% and the 10-year fell 1.0 bp to 4.83%, while the 30-year rose 0.6 bp to 5.23%. The 2- to 10-year spread widened 2.4 bp to 15.7 bp, reversing only part of the past month’s narrowing. A 2.1 bp drop in the 10-year breakeven to 2.07% more than offset a 1.1 bp rise in the real yield to 2.76%. WTI and Brent both fell as reports pointed to continued crude flows through the Strait of Hormuz.\n\nCheaper gasoline pushed November producer prices down 0.1%, less than forecast, while prices excluding food, energy and trade services rose 0.4% for a second month. Several economists raised their core PCE estimates after the release. New York Fed President John Williams said further tightening would likely be appropriate next year, citing persistent price pressure where AI demand is outrunning supply. Futures put the odds of a 25 bp January hike at about 80%, while new Treasury options positions targeted a 10-year yield below 4.70%.\n\nOracle rallied about 10%, but all 11 S&P 500 sectors fell as investors weighed persistent inflation and the cost of financing AI infrastructure. U.S. high-yield and hard-currency emerging-market spreads widened modestly. Brightspeed filed for Chapter 11 with roughly $10 billion of debt and a lender backstop for $2.5 billion in bankruptcy financing. Chile surprised markets with its first rate hike since 2022, raising its policy rate to 4.75% after a weaker peso pushed up import costs.",
+    "summary": "The 30-year yield rose 0.6 bp to 5.23%, while lower inflation compensation pulled the 10-year yield down even as its real yield rose."
   },
-  "report_date": "2026-12-14",
-  "run_id": "daily-fi-correction-2026-12-14-be0590354507",
+  "report_date": "2026-12-15",
+  "run_id": "daily-fi-simple-2026-12-15-5292aa20-c585ca8e",
   "watch_events": [
     {
       "category": "U.S. inflation",
-      "date": "Tuesday, 8:30 a.m. ET (PPI)",
+      "date": "Dec. 23",
       "id": "watch-01",
-      "market_implication": "A hotter core reading could reinforce expectations of more Fed hikes and lift short-term Treasury yields.",
-      "market_trigger": "Consensus sees headline PPI down 0.2% on the month and annual core PPI edging up to 5.1%.",
-      "title": "U.S. producer prices and the Fed outlook",
-      "watch_line": "Watch whether easing headline price pressure extends to core producer prices."
+      "market_implication": "Another firm reading would reinforce January hike expectations and put upward pressure on short Treasury yields.",
+      "market_trigger": "A fourth straight 0.3% monthly rise would match most of the estimates cited after the producer-price report.",
+      "title": "November U.S. core PCE",
+      "watch_line": "Watch how much of November’s producer-price pressure reaches the Fed’s preferred inflation measure."
+    },
+    {
+      "category": "Monetary policy",
+      "date": "Wednesday",
+      "id": "watch-02",
+      "market_implication": "A steadier rupiah would ease the currency drag on foreign holders of local bonds; further weakness could push yields higher.",
+      "market_trigger": "If Bank Indonesia hikes, watch whether the rupiah stabilizes or continues to weaken.",
+      "title": "Bank Indonesia rate decision",
+      "watch_line": "Economists are evenly split between a hold at 6% and a 25 bp hike."
     },
     {
       "category": "Monetary policy",
       "date": "Friday",
-      "id": "watch-02",
-      "market_implication": "A signal that the next hike could come sooner would put upward pressure on short-dated Japanese government yields.",
-      "market_trigger": "Watch whether November CPI and the BOJ’s guidance point to another increase soon after the expected hike.",
-      "title": "Japan CPI and the BOJ decision",
-      "watch_line": "With a hike to 1.5% largely priced in, the question is how soon the BOJ could move again."
-    },
-    {
-      "category": "Corporate credit",
-      "date": "Thursday",
       "id": "watch-03",
-      "market_implication": "Strong demand would give creditors more evidence of current AI demand, while new data-center debt still depends on future revenue.",
-      "market_trigger": "Watch whether Micron’s results show that memory demand is also strong.",
-      "title": "Micron earnings and AI financing",
-      "watch_line": "Micron offers a separate look at memory demand after Oracle’s cloud-sales beat."
+      "market_implication": "A signal that hikes can continue at that pace would support higher short-term Japanese yields.",
+      "market_trigger": "Ueda’s assessment of financing conditions signals room to maintain the recent pace of roughly one hike every 3 months.",
+      "title": "Bank of Japan rate decision",
+      "watch_line": "A move to 1.50% is largely priced in, leaving the vote and Governor Ueda’s guidance in focus."
     }
   ],
   "yield_heat_map": {
     "rows": [
       {
-        "change_1d": "-4.85 bp",
-        "change_1m": "-13.14 bp",
-        "change_1w": "-7.93 bp",
+        "change_1d": "-3.38 bp",
+        "change_1m": "-16.52 bp",
+        "change_1w": "-15.1 bp",
         "id": "ust2y_ny_close",
-        "last": "4.7105%",
+        "last": "4.6767%",
         "reference_type": "source_specific",
         "tenor": "2Y",
-        "timestamp": "2026-12-14T21:59:59.000Z"
+        "timestamp": "2026-12-15T22:00:00.000Z"
       },
       {
-        "change_1d": "-5.54 bp",
-        "change_1m": "-27.64 bp",
-        "change_1w": "-14.12 bp",
+        "change_1d": "-1.79 bp",
+        "change_1m": "-29.43 bp",
+        "change_1w": "-19.86 bp",
         "id": "ust5y_ny_close",
-        "last": "4.6852%",
+        "last": "4.6673%",
         "reference_type": "source_specific",
         "tenor": "5Y",
-        "timestamp": "2026-12-14T21:59:59.000Z"
+        "timestamp": "2026-12-15T21:59:58.000Z"
       },
       {
-        "change_1d": "-4.98 bp",
-        "change_1m": "-29.19 bp",
-        "change_1w": "-15.02 bp",
+        "change_1d": "-1 bp",
+        "change_1m": "-30.19 bp",
+        "change_1w": "-18.84 bp",
         "id": "ust10y_ny_close",
-        "last": "4.8433%",
+        "last": "4.8333%",
         "reference_type": "source_specific",
         "tenor": "10Y",
-        "timestamp": "2026-12-14T21:59:59.000Z"
+        "timestamp": "2026-12-15T21:59:59.000Z"
       },
       {
-        "change_1d": "-4.62 bp",
-        "change_1m": "-23.83 bp",
-        "change_1w": "-12.86 bp",
+        "change_1d": "+0.61 bp",
+        "change_1m": "-23.22 bp",
+        "change_1w": "-15.41 bp",
         "id": "ust30y_ny_close",
-        "last": "5.2272%",
+        "last": "5.2333%",
         "reference_type": "source_specific",
         "tenor": "30Y",
-        "timestamp": "2026-12-14T21:59:59.000Z"
+        "timestamp": "2026-12-15T21:59:59.000Z"
       },
       {
-        "change_1d": "-0.13 bp",
-        "change_1m": "-16.05 bp",
-        "change_1w": "-7.09 bp",
+        "change_1d": "+2.38 bp",
+        "change_1m": "-13.67 bp",
+        "change_1w": "-3.74 bp",
         "id": "ust_2s10s_curve",
-        "last": "13.28 bp",
+        "last": "15.66 bp",
         "reference_type": "source_specific",
         "tenor": "2S10S",
-        "timestamp": "2026-12-14"
+        "timestamp": "2026-12-15"
       },
       {
-        "change_1d": "+0.23 bp",
-        "change_1m": "-10.69 bp",
-        "change_1w": "-4.93 bp",
+        "change_1d": "+3.99 bp",
+        "change_1m": "-6.7 bp",
+        "change_1w": "-0.31 bp",
         "id": "ust_2s30s_curve",
-        "last": "51.67 bp",
+        "last": "55.66 bp",
         "reference_type": "source_specific",
         "tenor": "2S30S",
-        "timestamp": "2026-12-14"
+        "timestamp": "2026-12-15"
       },
       {
-        "change_1d": "-1.25 bp",
-        "change_1m": "-12.95 bp",
-        "change_1w": "-5.29 bp",
+        "change_1d": "+0.8 bp",
+        "change_1m": "-12.15 bp",
+        "change_1w": "-5.78 bp",
         "id": "ust_2s5s10s_bfly",
-        "last": "-18.34 bp",
+        "last": "-17.54 bp",
         "reference_type": "source_specific",
         "tenor": "2S5S10S",
-        "timestamp": "2026-12-14"
+        "timestamp": "2026-12-15"
       },
       {
-        "change_1d": "-0.49 bp",
-        "change_1m": "-21.41 bp",
-        "change_1w": "-9.25 bp",
+        "change_1d": "+0.77 bp",
+        "change_1m": "-20.64 bp",
+        "change_1w": "-7.17 bp",
         "id": "ust_2s10s30s_bfly",
-        "last": "-25.11 bp",
+        "last": "-24.34 bp",
         "reference_type": "source_specific",
         "tenor": "2S10S30S",
-        "timestamp": "2026-12-14"
+        "timestamp": "2026-12-15"
       },
       {
-        "change_1d": "-2.94 bp",
-        "change_1m": "-13.39 bp",
-        "change_1w": "-11.76 bp",
+        "change_1d": "+1.06 bp",
+        "change_1m": "-12.33 bp",
+        "change_1w": "-11.86 bp",
         "id": "tips10y_ny_close",
-        "last": "2.7508%",
+        "last": "2.7614%",
         "reference_type": "source_specific",
         "tenor": "10TIPS",
-        "timestamp": "2026-12-14T21:59:59.000Z"
+        "timestamp": "2026-12-15T21:59:59.000Z"
       },
       {
-        "change_1d": "-2.04 bp",
-        "change_1m": "-15.8 bp",
-        "change_1w": "-3.26 bp",
+        "change_1d": "-2.06 bp",
+        "change_1m": "-17.86 bp",
+        "change_1w": "-6.98 bp",
         "id": "be10y_ny_close",
-        "last": "2.0925%",
+        "last": "2.0719%",
         "reference_type": "source_specific",
         "tenor": "10BE",
-        "timestamp": "2026-12-14"
+        "timestamp": "2026-12-15"
       }
     ],
     "source_label": "Bloomberg"
