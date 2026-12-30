@@ -1,0 +1,158 @@
+{
+  "auctions": {
+    "rows": [],
+    "status": "none",
+    "upcoming": []
+  },
+  "funding": {
+    "overnight_reverse_repo": [
+      {
+        "accepted_counterparties": 1,
+        "award_rate_pct": 4.0,
+        "operation_date": "2026-12-30",
+        "total_accepted_usd": 600000000
+      }
+    ],
+    "reference_rates": [
+      {
+        "change_1d_bp": -1.0,
+        "change_1m_bp": 23.0,
+        "change_1w_bp": 4.0,
+        "effective_date": "2026-12-29",
+        "percentile_1_pct": 4.16,
+        "percentile_99_pct": 4.3,
+        "rate_pct": 4.21,
+        "series": "SOFR",
+        "volume_usd_bn": 3277.0
+      },
+      {
+        "change_1d_bp": 0.0,
+        "change_1m_bp": 26.0,
+        "change_1w_bp": 0.0,
+        "effective_date": "2026-12-29",
+        "rate_pct": 4.14,
+        "series": "EFFR"
+      },
+      {
+        "change_1d_bp": 0.0,
+        "change_1m_bp": 26.0,
+        "change_1w_bp": 0.0,
+        "effective_date": "2026-12-29",
+        "rate_pct": 4.14,
+        "series": "OBFR"
+      },
+      {
+        "change_1d_bp": -1.0,
+        "change_1m_bp": 24.0,
+        "change_1w_bp": 4.0,
+        "effective_date": "2026-12-29",
+        "rate_pct": 4.19,
+        "series": "TGCR"
+      },
+      {
+        "change_1d_bp": -1.0,
+        "change_1m_bp": 24.0,
+        "change_1w_bp": 4.0,
+        "effective_date": "2026-12-29",
+        "rate_pct": 4.19,
+        "series": "BGCR"
+      }
+    ],
+    "repo_srf_daily": [
+      {
+        "operation_date": "2026-12-30",
+        "total_accepted_usd": 0
+      }
+    ],
+    "source_notice": "new_york_fed_markets_data_v1"
+  },
+  "rates": {
+    "policy_id": "rates_supplement_v1",
+    "rows": [
+      {
+        "change_1d": "-2.54 bp",
+        "change_1m": "+15.72 bp",
+        "change_1w": "-3.67 bp",
+        "id": "bill_3m",
+        "kind": "bill",
+        "last": "4.4047%",
+        "tenor": "3M"
+      },
+      {
+        "change_1d": "-1.16 bp",
+        "change_1m": "+17.31 bp",
+        "change_1w": "-1.15 bp",
+        "id": "bill_6m",
+        "kind": "bill",
+        "last": "4.6503%",
+        "tenor": "6M"
+      },
+      {
+        "change_1d": "-2.23 bp",
+        "change_1m": "+13.63 bp",
+        "change_1w": "-2.27 bp",
+        "id": "bill_12m",
+        "kind": "bill",
+        "last": "4.7178%",
+        "tenor": "12M"
+      },
+      {
+        "change_1d": "+0.74 bp",
+        "change_1m": "+15.53 bp",
+        "change_1w": "+4.76 bp",
+        "id": "real_5y",
+        "kind": "real",
+        "last": "2.7189%",
+        "tenor": "5Y"
+      },
+      {
+        "change_1d": "+2.60 bp",
+        "change_1m": "+12.90 bp",
+        "change_1w": "+7.42 bp",
+        "id": "real_20y",
+        "kind": "real",
+        "last": "3.3481%",
+        "tenor": "20Y"
+      },
+      {
+        "change_1d": "+3.01 bp",
+        "change_1m": "+13.69 bp",
+        "change_1w": "+7.75 bp",
+        "id": "real_30y",
+        "kind": "real",
+        "last": "3.3347%",
+        "tenor": "30Y"
+      },
+      {
+        "change_1d": "-1.45 bp",
+        "change_1m": "-0.98 bp",
+        "change_1w": "-1.83 bp",
+        "id": "breakeven_5y",
+        "kind": "breakeven",
+        "last": "2.1686%",
+        "tenor": "5Y"
+      },
+      {
+        "change_1d": "-0.52 bp",
+        "change_1m": "+2.76 bp",
+        "change_1w": "-0.13 bp",
+        "id": "breakeven_30y",
+        "kind": "breakeven",
+        "last": "2.1511%",
+        "tenor": "30Y"
+      },
+      {
+        "change_1d": "+3.56 bp",
+        "change_1m": "-1.24 bp",
+        "change_1w": "+9.76 bp",
+        "id": "curve_3m10y",
+        "kind": "curve",
+        "last": "+66.97 bp",
+        "tenor": "3M10Y"
+      }
+    ],
+    "source_label": "Bloomberg"
+  },
+  "report_date": "2026-12-30",
+  "schema_version": 1
+}
